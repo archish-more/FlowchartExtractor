@@ -15,7 +15,7 @@ def test_iter_images_single_file(tmp_path):
 
 
 def test_iter_images_folder_sorted(tmp_path):
-    (tmp_path / "b.png"); _write_img(tmp_path / "b.png")
+    _write_img(tmp_path / "b.png")
     _write_img(tmp_path / "a.png")
     (tmp_path / "notes.txt").write_text("x", encoding="utf-8")
     got = [p.name for p in iter_images(tmp_path)]

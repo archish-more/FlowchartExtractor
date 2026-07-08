@@ -24,22 +24,27 @@ def _make_client():
 @click.option("--model", default="claude-opus-4-8", help="Vision model id.")
 def main(target: Path, out_dir: Path, no_overlay: bool, model: str) -> None:
     """Extract structured JSON from flowchart image(s)."""
-    client = _make_client()
     images = iter_images(target)
     if not images:
         raise click.ClickException(f"No images found at {target}")
+    client = _make_client()
 
     had_empty = False
+    had_error = False
     for img in images:
-        result = process_image(img, out_dir, client=client, model=model,
-                               overlay=not no_overlay)
-        n_nodes, n_edges = len(result.nodes), len(result.edges)
-        click.echo(f"{img.name}: {n_nodes} nodes, {n_edges} edges "
-                   f"-> {out_dir / (img.stem + '.json')}")
-        for w in result.warnings:
-            click.echo(f"  warning: {w}", err=True)
-        if not result.nodes:
-            had_empty = True
+        try:
+            result = process_image(img, out_dir, client=client, model=model,
+                                   overlay=not no_overlay)
+            n_nodes, n_edges = len(result.nodes), len(result.edges)
+            click.echo(f"{img.name}: {n_nodes} nodes, {n_edges} edges "
+                       f"-> {out_dir / (img.stem + '.json')}")
+            for w in result.warnings:
+                click.echo(f"  warning: {w}", err=True)
+            if not result.nodes:
+                had_empty = True
+        except Exception as exc:
+            click.echo(f"{img.name}: failed - {exc}", err=True)
+            had_error = True
 
-    if had_empty:
+    if had_empty or had_error:
         sys.exit(2)

@@ -51,3 +51,27 @@ def test_build_result_tolerates_missing_optional_fields():
     r = build_result(raw, width=10, height=10, source_image="a.png", scale=1.0)
     assert r.canvas.diagram_type == "digital"
     assert r.nodes[0].text == ""
+
+
+def test_build_result_skips_node_missing_bbox():
+    raw = {
+        "nodes": [
+            {"id": "n1", "type": "rectangle", "bbox": [0, 0, 10, 10]},
+            {"id": "n2", "type": "circle"},  # no bbox
+        ],
+        "edges": [],
+    }
+    r = build_result(raw, width=100, height=100, source_image="a.png", scale=1.0)
+    assert len(r.nodes) == 1
+    assert r.nodes[0].id == "n1"
+    assert any("malformed node" in w for w in r.warnings)
+
+
+def test_build_result_skips_edge_missing_target():
+    raw = {
+        "nodes": [{"id": "n1", "type": "rectangle", "bbox": [0, 0, 10, 10]}],
+        "edges": [{"id": "e1", "source": "n1"}],  # missing target
+    }
+    r = build_result(raw, width=100, height=100, source_image="a.png", scale=1.0)
+    assert len(r.edges) == 0
+    assert any("malformed edge" in w for w in r.warnings)

@@ -3,6 +3,11 @@ import numpy as np
 from .geometry import nearest_node, verify_arrow
 from .schema import Edge, Endpoints, Node, Result
 
+# Minimum straightness ratio for geometry to be trusted as a confirmation.
+# A shaft scoring below this threshold indicates a curved or fragmented line;
+# the geometry endpoint pair is ignored and the edge falls back to vlm_only.
+STRAIGHTNESS_MIN = 0.5
+
 
 def _node_map(nodes: list[Node]) -> dict[str, Node]:
     return {n.id: n for n in nodes}
@@ -19,6 +24,14 @@ def reconcile(
     For each edge whose source/target resolve to known nodes, ``verify`` is
     called and the edge is classified as geometry_confirmed, geometry_conflict,
     or vlm_only. Returns a new Result; the input is not mutated.
+
+    A matched geometry pair (endpoints snap to the correct source/target nodes)
+    is only accepted as ``geometry_confirmed`` when
+    ``geo.straightness >= STRAIGHTNESS_MIN``.  If the pair matches but the shaft
+    is too curved (straightness < STRAIGHTNESS_MIN), the result is treated as
+    ``vlm_only`` — the VLM endpoints are retained and ``needs_review`` is set
+    according to the original confidence.  This avoids false upgrades on dense
+    or hand-drawn diagrams where the geometry contour is noisy.
 
     ``near_threshold`` is currently RESERVED and not yet applied: node matching
     uses ``nearest_node`` (nearest by bbox center) with no distance gate. A
@@ -48,13 +61,19 @@ def reconcile(
         matched = {near_start, near_end} == {e.source, e.target}
 
         if matched:
-            e.verification = "geometry_confirmed"
-            e.endpoints = Endpoints(
-                start=[geo.start[0], geo.start[1]],
-                end=[geo.end[0], geo.end[1]],
-            )
-            e.confidence = max(e.confidence, 0.9)
-            e.needs_review = False
+            if geo.straightness >= STRAIGHTNESS_MIN:
+                e.verification = "geometry_confirmed"
+                e.endpoints = Endpoints(
+                    start=[geo.start[0], geo.start[1]],
+                    end=[geo.end[0], geo.end[1]],
+                )
+                e.confidence = max(e.confidence, 0.9)
+                e.needs_review = False
+            else:
+                # Pair agreed but shaft quality too poor to upgrade.
+                e.verification = "vlm_only"
+                e.needs_review = e.confidence < 0.5
+                # endpoints intentionally left as-is (VLM's original value)
         else:
             e.verification = "geometry_conflict"
             e.confidence = min(e.confidence, 0.4)

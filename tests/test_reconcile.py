@@ -80,3 +80,14 @@ def test_reconcile_node_missing_from_map():
     fake = lambda img, s, t, **k: GeoResult(start=(11, 50), end=(189, 50), straightness=0.95)
     out = reconcile(_img(), result, verify=fake)
     assert out.edges[0].verification == "vlm_only"
+
+
+def test_matched_but_low_straightness_falls_back_to_vlm_only():
+    # endpoints snap to correct (a,b) pair but straightness is too low
+    base = _base_result(0.8)
+    fake = lambda img, s, t, **k: GeoResult(start=(11, 50), end=(189, 50), straightness=0.2)
+    out = reconcile(_img(), base, verify=fake)
+    e = out.edges[0]
+    assert e.verification == "vlm_only"
+    # VLM endpoints retained (None, since _base_result sets no endpoints)
+    assert e.endpoints is None

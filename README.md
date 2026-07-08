@@ -28,6 +28,9 @@ flowchart-extract ./diagrams/ --out results/
 
 # skip the annotated overlay
 flowchart-extract diagram.png --no-overlay
+
+# choose a vision model (default: claude-opus-4-8)
+flowchart-extract diagram.png --model claude-sonnet-4-5 --out results/
 ```
 
 Each image produces `<name>.json` and `<name>.overlay.png`. Edges carry a
@@ -37,6 +40,25 @@ Each image produces `<name>.json` and `<name>.overlay.png`. Edges carry a
 ## Test
 
 ```bash
+# bash
 python -m pytest              # offline suite
 RUN_LIVE=1 python -m pytest   # includes one real API call
+
+# PowerShell
+python -m pytest
+$env:RUN_LIVE="1"; python -m pytest
 ```
+
+## Known limitations (v1)
+
+- **Real-image regression fixtures**: accuracy on real hand-drawn photos is
+  currently validated only via the optional live test (`RUN_LIVE=1`) and manual
+  inspection. There are no committed real-image regression fixtures yet because
+  there is no labeled dataset. Add one or more representative images as fixtures
+  when a labeled dataset becomes available.
+
+- **Straightness gate**: the geometry layer uses a basic straightness ratio to
+  decide whether an arrow shaft is clean enough to confirm a connection. The
+  `near_threshold` distance gate is reserved (not yet applied) because a naive
+  center-distance gate mishandles large nodes — confirmed-arrow endpoints sit at
+  node borders, not centers.

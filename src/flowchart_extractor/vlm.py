@@ -52,51 +52,88 @@ def _scale_point(p: list[float], s: float) -> list[float]:
     return [p[0] * s, p[1] * s]
 
 
+def _short(obj, n: int = 120) -> str:
+    s = repr(obj)
+    return s if len(s) <= n else s[:n] + "…"
+
+
+def _valid_node(n: object) -> bool:
+    """Return True iff n is a dict with id, type, and a 4-number bbox."""
+    if not isinstance(n, dict):
+        return False
+    if "id" not in n or "type" not in n:
+        return False
+    bbox = n.get("bbox")
+    if not isinstance(bbox, (list, tuple)) or len(bbox) != 4:
+        return False
+    return all(isinstance(c, (int, float)) for c in bbox)
+
+
+def _valid_edge(e: object) -> bool:
+    """Return True iff e is a dict with id, source, and target."""
+    if not isinstance(e, dict):
+        return False
+    return "id" in e and "source" in e and "target" in e
+
+
 def build_result(
     raw: dict, width: int, height: int, source_image: str, scale: float
 ) -> Result:
+    warnings: list[str] = []
     nodes: list[Node] = []
     for n in raw.get("nodes", []):
-        bbox = [c * scale for c in n["bbox"]]
-        nodes.append(
-            Node(
-                id=str(n["id"]),
-                type=str(n.get("type", "unknown")),
-                bbox=bbox,
-                text=str(n.get("text", "")),
-                color=str(n.get("color", "")),
-                confidence=float(n.get("confidence", 0.0)),
+        if not _valid_node(n):
+            warnings.append(f"skipped malformed node: {_short(n)}")
+            continue
+        try:
+            bbox = [c * scale for c in n["bbox"]]
+            nodes.append(
+                Node(
+                    id=str(n["id"]),
+                    type=str(n.get("type", "unknown")),
+                    bbox=bbox,
+                    text=str(n.get("text", "")),
+                    color=str(n.get("color", "")),
+                    confidence=float(n.get("confidence", 0.0)),
+                )
             )
-        )
+        except (ValueError, KeyError, TypeError):
+            warnings.append(f"skipped malformed node: {_short(n)}")
     edges: list[Edge] = []
     for e in raw.get("edges", []):
-        endpoints = None
-        ep = e.get("endpoints")
-        if ep and "start" in ep and "end" in ep:
-            endpoints = Endpoints(
-                start=_scale_point(ep["start"], scale),
-                end=_scale_point(ep["end"], scale),
+        if not _valid_edge(e):
+            warnings.append(f"skipped malformed edge: {_short(e)}")
+            continue
+        try:
+            endpoints = None
+            ep = e.get("endpoints")
+            if ep and "start" in ep and "end" in ep:
+                endpoints = Endpoints(
+                    start=_scale_point(ep["start"], scale),
+                    end=_scale_point(ep["end"], scale),
+                )
+            edges.append(
+                Edge(
+                    id=str(e["id"]),
+                    source=str(e["source"]),
+                    target=str(e["target"]),
+                    style=e.get("style", "solid"),
+                    label=str(e.get("label", "")),
+                    directed=bool(e.get("directed", True)),
+                    endpoints=endpoints,
+                    confidence=float(e.get("confidence", 0.0)),
+                    verification="vlm_only",
+                )
             )
-        edges.append(
-            Edge(
-                id=str(e["id"]),
-                source=str(e["source"]),
-                target=str(e["target"]),
-                style=e.get("style", "solid"),
-                label=str(e.get("label", "")),
-                directed=bool(e.get("directed", True)),
-                endpoints=endpoints,
-                confidence=float(e.get("confidence", 0.0)),
-                verification="vlm_only",
-            )
-        )
+        except (ValueError, KeyError, TypeError):
+            warnings.append(f"skipped malformed edge: {_short(e)}")
     canvas = Canvas(
         width=width,
         height=height,
         source_image=source_image,
         diagram_type=raw.get("diagram_type", "digital"),
     )
-    return Result(canvas=canvas, nodes=nodes, edges=edges)
+    return Result(canvas=canvas, nodes=nodes, edges=edges, warnings=warnings)
 
 
 def _message_text(response) -> str:
@@ -133,7 +170,7 @@ def _make_request(client, model: str, image_b64: str, extra: str) -> dict:
 def extract(
     image_b64: str,
     client,
-    model: str = "claude-opus-4-8",
+    model: str = "claude-sonnet-4-6",
     max_retries: int = 3,
     sleep=time.sleep,
 ) -> dict:

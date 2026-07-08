@@ -36,3 +36,26 @@ def test_cli_exits_nonzero_when_no_shapes(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "_make_client", lambda: object())
     result = CliRunner().invoke(cli.main, [str(src), "--out", str(tmp_path / "o")])
     assert result.exit_code != 0
+
+
+def test_cli_batch_continues_after_one_image_fails(tmp_path, monkeypatch):
+    img_a = tmp_path / "a.png"; _write_img(img_a)
+    img_b = tmp_path / "b.png"; _write_img(img_b)
+    out = tmp_path / "out"
+
+    calls = []
+
+    def fake_process(path, out_dir, client, model, overlay, **k):
+        calls.append(path.name)
+        if path.name.startswith("a"):
+            raise RuntimeError("simulated failure")
+        from flowchart_extractor.schema import Result, Canvas, Node
+        return Result(canvas=Canvas(width=1, height=1, source_image=str(path)),
+                      nodes=[Node(id="n1", type="circle", bbox=[0, 0, 1, 1])])
+
+    monkeypatch.setattr(cli, "process_image", fake_process)
+    monkeypatch.setattr(cli, "_make_client", lambda: object())
+    result = CliRunner().invoke(cli.main, [str(tmp_path), "--out", str(out)])
+    assert result.exception is None or isinstance(result.exception, SystemExit)
+    assert result.exit_code != 0
+    assert set(calls) == {"a.png", "b.png"}
