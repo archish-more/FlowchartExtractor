@@ -35,7 +35,7 @@ def build_prompt() -> str:
 
 
 def parse_response(text: str) -> dict:
-    fenced = re.search(r"```(?:json)?\s*(.*?)```", text, re.DOTALL)
+    fenced = re.search(r"```[^\n]*\n(.*?)```", text, re.DOTALL)
     candidate = fenced.group(1) if fenced else text
     start = candidate.find("{")
     end = candidate.rfind("}")
@@ -86,6 +86,7 @@ def build_result(
                 directed=bool(e.get("directed", True)),
                 endpoints=endpoints,
                 confidence=float(e.get("confidence", 0.0)),
+                verification="vlm_only",
             )
         )
     canvas = Canvas(

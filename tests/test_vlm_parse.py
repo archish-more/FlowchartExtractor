@@ -19,6 +19,11 @@ def test_parse_response_strips_code_fence():
     assert parse_response(text) == {"nodes": [], "edges": []}
 
 
+def test_parse_response_strips_bare_fence():
+    text = "```\n{\"nodes\": [], \"edges\": []}\n```"
+    assert parse_response(text) == {"nodes": [], "edges": []}
+
+
 def test_parse_response_raises_on_garbage():
     with pytest.raises(VLMParseError):
         parse_response("sorry, I cannot help with that")
@@ -38,6 +43,7 @@ def test_build_result_scales_coordinates():
     assert r.nodes[0].bbox == [2, 4, 6, 8]
     assert r.edges[0].endpoints.start == [2, 2]
     assert r.edges[0].verification == "vlm_only"
+    assert r.edges[0].needs_review is False
 
 
 def test_build_result_tolerates_missing_optional_fields():
