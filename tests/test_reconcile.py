@@ -52,3 +52,31 @@ def test_vlm_only_high_confidence_no_review():
     fake = lambda img, s, t, **k: None
     out = reconcile(_img(), _base_result(0.9), verify=fake)
     assert out.edges[0].needs_review is False
+
+
+def test_reconcile_does_not_mutate_input():
+    # a fake that would flip confidence/verification/needs_review on the copy
+    fake = lambda img, s, t, **k: GeoResult(start=(11, 50), end=(189, 50), straightness=0.95)
+    base = _base_result(0.6)
+    orig_conf = base.edges[0].confidence
+    orig_verification = base.edges[0].verification
+    orig_needs_review = base.edges[0].needs_review
+
+    reconcile(_img(), base, verify=fake)
+
+    assert base.edges[0].confidence == orig_conf
+    assert base.edges[0].verification == orig_verification
+    assert base.edges[0].needs_review == orig_needs_review
+
+
+def test_reconcile_node_missing_from_map():
+    # edge target 'c' is not in the nodes list -> src/tgt None -> geo None path
+    result = Result(
+        canvas=Canvas(width=200, height=100, source_image="a.png"),
+        nodes=[Node(id="a", type="rectangle", bbox=[0, 40, 20, 20])],
+        edges=[Edge(id="e1", source="a", target="c", confidence=0.8)],
+    )
+    # fake would signal confirmation, but it must never be called for this edge
+    fake = lambda img, s, t, **k: GeoResult(start=(11, 50), end=(189, 50), straightness=0.95)
+    out = reconcile(_img(), result, verify=fake)
+    assert out.edges[0].verification == "vlm_only"

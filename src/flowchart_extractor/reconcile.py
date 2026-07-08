@@ -14,6 +14,18 @@ def reconcile(
     verify=verify_arrow,
     near_threshold: float = 40.0,
 ) -> Result:
+    """Merge VLM-extracted edges with geometry verification into a new Result.
+
+    For each edge whose source/target resolve to known nodes, ``verify`` is
+    called and the edge is classified as geometry_confirmed, geometry_conflict,
+    or vlm_only. Returns a new Result; the input is not mutated.
+
+    ``near_threshold`` is currently RESERVED and not yet applied: node matching
+    uses ``nearest_node`` (nearest by bbox center) with no distance gate. A
+    future refinement may reject a geometry endpoint whose nearest node is
+    farther than ``near_threshold``, but a naive center-distance gate is unsafe
+    because confirmed-arrow endpoints sit at node borders, not centers.
+    """
     nodes = result.nodes
     nmap = _node_map(nodes)
     new_edges: list[Edge] = []
