@@ -1,5 +1,6 @@
 import json
 import re
+import time
 
 from .schema import Canvas, Edge, Endpoints, Node, Result
 
@@ -96,3 +97,68 @@ def build_result(
         diagram_type=raw.get("diagram_type", "digital"),
     )
     return Result(canvas=canvas, nodes=nodes, edges=edges)
+
+
+def _message_text(response) -> str:
+    return response.content[0].text
+
+
+def _make_request(client, model: str, image_b64: str, extra: str) -> dict:
+    prompt = build_prompt()
+    if extra:
+        prompt = prompt + "\n\n" + extra
+    response = client.messages.create(
+        model=model,
+        max_tokens=4096,
+        messages=[
+            {
+                "role": "user",
+                "content": [
+                    {
+                        "type": "image",
+                        "source": {
+                            "type": "base64",
+                            "media_type": "image/png",
+                            "data": image_b64,
+                        },
+                    },
+                    {"type": "text", "text": prompt},
+                ],
+            }
+        ],
+    )
+    return parse_response(_message_text(response))
+
+
+def extract(
+    image_b64: str,
+    client,
+    model: str = "claude-opus-4-8",
+    max_retries: int = 3,
+    sleep=time.sleep,
+) -> dict:
+    last_exc: Exception | None = None
+    reprompted = False
+    extra = ""
+    attempt = 0
+    while attempt < max_retries:
+        attempt += 1
+        try:
+            return _make_request(client, model, image_b64, extra)
+        except VLMParseError as exc:
+            last_exc = exc
+            if reprompted:
+                raise
+            reprompted = True
+            extra = (
+                "Your previous reply was not valid JSON "
+                f"({exc}). Reply with ONLY the JSON object."
+            )
+            # re-prompt does not count against backoff sleep
+        except Exception as exc:  # API/transport error
+            last_exc = exc
+            if attempt >= max_retries:
+                raise
+            sleep(2 ** (attempt - 1))
+    assert last_exc is not None
+    raise last_exc
