@@ -1,0 +1,5118 @@
+{
+  "source_file": "Testing.pptx",
+  "slides": [
+    {
+      "canvas": {
+        "width": 1280,
+        "height": 720,
+        "source_image": "Testing_slide1",
+        "diagram_type": "digital"
+      },
+      "nodes": [
+        {
+          "id": "333",
+          "type": "rect",
+          "bbox": [
+            603.3287139107612,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Supplier Send Email Ready for PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "9",
+          "type": "rect",
+          "bbox": [
+            467.9602099737533,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Get\nAcknowledgement",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "270",
+          "type": "rect",
+          "bbox": [
+            1040.950026246719,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Shipping Notification",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "19",
+          "type": "rect",
+          "bbox": [
+            890.7158005249344,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Inbound Delivery No. Attached to Shipment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "340",
+          "type": "can",
+          "bbox": [
+            213.8563779527559,
+            638.3353280839895,
+            56.69291338582677,
+            30.236220472440944
+          ],
+          "text": "SAP",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "System / Extract",
+          "semantic_type": "data_object",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "341"
+          ]
+        },
+        {
+          "id": "341",
+          "type": "rect",
+          "bbox": [
+            203.8981627296588,
+            667.9433070866141,
+            76.60944881889763,
+            17.55685039370079
+          ],
+          "text": "Purchase Order",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "System / Extract",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "272",
+          "type": "rect",
+          "bbox": [
+            187.99160104986876,
+            282.5404724409449,
+            109.44556430446194,
+            37.79527559055118
+          ],
+          "text": "PO Created Manually Based on Master Project Plan for Rejections",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "3"
+          ]
+        },
+        {
+          "id": "274",
+          "type": "rect",
+          "bbox": [
+            330.3965354330709,
+            282.5404724409449,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "PO Approval by  Supervisor",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "285",
+          "type": "rect",
+          "bbox": [
+            467.9602099737533,
+            282.5404724409449,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Send PO via Email to Supplier (shared NTP)",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "276"
+          ]
+        },
+        {
+          "id": "338",
+          "type": "rect",
+          "bbox": [
+            603.3287139107612,
+            282.5404724409449,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Purchasing Send to Quality Team to Perform PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "44"
+          ]
+        },
+        {
+          "id": "347",
+          "type": "rect",
+          "bbox": [
+            745.205564304462,
+            282.5404724409449,
+            127.94509186351706,
+            37.79527559055118
+          ],
+          "text": "Upon receipt of Packing List, Inbound, Delivery No. Created by Purchasing dept.",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "43",
+          "type": "rect",
+          "bbox": [
+            1040.950026246719,
+            282.5404724409449,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receive Shipping Notification from Supplier",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "262",
+          "type": "rect",
+          "bbox": [
+            600.4645669291339,
+            343.6296062992126,
+            105.02719160104986,
+            37.79527559055118
+          ],
+          "text": "Quality Team Confirm Completion of PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Quality Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "44"
+          ]
+        },
+        {
+          "id": "3",
+          "type": "rect",
+          "bbox": [
+            198.1381627296588,
+            323.26572178477693,
+            109.44556430446194,
+            24.10257217847769
+          ],
+          "text": "MRP not considered\nNo PRs",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Purchasing Department",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "44",
+          "type": "rect",
+          "bbox": [
+            600.4645669291339,
+            382.1807874015748,
+            105.02719160104986,
+            41.529763779527556
+          ],
+          "text": "PSI Request\nPSI Inspection\nPSI ticket",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Quality Department",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "276",
+          "type": "rect",
+          "bbox": [
+            1040.950026246719,
+            267.7581102362205,
+            99.29900262467191,
+            11.979947506561679
+          ],
+          "text": "Freight Request",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Purchasing Department",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "283",
+          "type": "rect",
+          "bbox": [
+            1040.950026246719,
+            427.5189501312336,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receiving Process",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Material Control",
+          "semantic_type": "subprocess",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "26",
+          "type": "ellipse",
+          "bbox": [
+            137.9579002624672,
+            291.9892913385827,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "Start",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "terminator",
+          "is_start": true,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "58",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            267.6419947506562,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Purchasing Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "60",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            338.6971128608924,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Quality Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "61",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            409.7522309711286,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Material Control",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "63",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            480.8073490813648,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Production Engineering",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "25",
+          "type": "ellipse",
+          "bbox": [
+            1172.4923884514435,
+            436.9677690288714,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "End",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Material Control",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": true,
+          "notes_applied": []
+        },
+        {
+          "id": "2",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            551.862467191601,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Accounting",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "7",
+          "type": "ellipse",
+          "bbox": [
+            1191.184251968504,
+            116.95779527559056,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "A",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "13",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            103.07086614173228,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "Shipping\nSupplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "15",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            148.2942782152231,
+            94.48818897637796,
+            49.42656167979003
+          ],
+          "text": "Receiving Supplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "17",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            197.72073490813648,
+            64.25196850393701,
+            69.92094488188977
+          ],
+          "text": "Project",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "23",
+          "type": "rect",
+          "bbox": [
+            187.99160104986876,
+            210.56692913385828,
+            109.44556430446194,
+            37.79527559055118
+          ],
+          "text": "PO Created Manually Based on Master Project Plan for FMI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "24"
+          ]
+        },
+        {
+          "id": "24",
+          "type": "rect",
+          "bbox": [
+            198.1381627296588,
+            251.2921784776903,
+            109.44556430446194,
+            24.10257217847769
+          ],
+          "text": "MRP not considered\nNo PRs",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Project",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "29",
+          "type": "ellipse",
+          "bbox": [
+            137.9579002624672,
+            220.01574803149606,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "Start",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "terminator",
+          "is_start": true,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "56",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            635.3977952755905,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "System / Extract",
+          "color": "#ffffff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "57",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            197.7208398950131,
+            30.236220472440944,
+            437.09364829396327
+          ],
+          "text": "KRC",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "256",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            551.862467191601,
+            64.25196850393701,
+            82.95202099737533
+          ],
+          "text": "Accounting",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "52",
+          "source": "270",
+          "target": "43",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1090.5995800524934,
+              144.8909186351706
+            ],
+            "end": [
+              1090.5995800524934,
+              282.5404724409449
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "10",
+          "source": "285",
+          "target": "9",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              517.6097637795276,
+              282.5404724409449
+            ],
+            "end": [
+              517.6097637795276,
+              144.8909186351706
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "16",
+          "source": "9",
+          "target": "333",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              567.2592125984252,
+              125.99328083989501
+            ],
+            "end": [
+              603.3287139107612,
+              125.99328083989501
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "46",
+          "source": "333",
+          "target": "338",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              652.9782677165355,
+              144.8909186351706
+            ],
+            "end": [
+              652.9782677165355,
+              282.5404724409449
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "6",
+          "source": "19",
+          "target": "270",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              990.0148031496063,
+              125.99328083989501
+            ],
+            "end": [
+              1040.9500262467193,
+              125.99328083989501
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "20",
+          "source": "347",
+          "target": "19",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              873.150656167979,
+              301.43811023622044
+            ],
+            "end": [
+              890.7158005249344,
+              125.99328083989501
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "342",
+          "source": "272",
+          "target": "340",
+          "style": "dashed",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              242.71443569553807,
+              320.33574803149605
+            ],
+            "end": [
+              242.2028346456693,
+              638.3353280839895
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "273",
+          "source": "272",
+          "target": "274",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              297.4371653543307,
+              301.4381102362205
+            ],
+            "end": [
+              330.3965354330709,
+              301.4381102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "261",
+          "source": "338",
+          "target": "262",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              652.9782677165355,
+              320.33574803149605
+            ],
+            "end": [
+              652.9781627296588,
+              343.6296062992126
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "59",
+          "source": "262",
+          "target": "347",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              705.4917585301837,
+              362.5272440944882
+            ],
+            "end": [
+              745.2055643044619,
+              301.4381102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "335",
+          "source": "274",
+          "target": "285",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              429.6955380577428,
+              301.4381102362205
+            ],
+            "end": [
+              467.9602099737533,
+              301.4381102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "357",
+          "source": "43",
+          "target": "283",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1090.5995800524934,
+              320.33574803149605
+            ],
+            "end": [
+              1090.5995800524934,
+              427.51895013123357
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "27",
+          "source": "26",
+          "target": "272",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              156.8555380577428,
+              301.4381102362205
+            ],
+            "end": [
+              187.9916010498688,
+              301.4381102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "28",
+          "source": "283",
+          "target": "25",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1140.2490288713911,
+              446.4165879265092
+            ],
+            "end": [
+              1172.4923884514437,
+              446.4165879265092
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "5",
+          "source": "270",
+          "target": "7",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1140.2490288713911,
+              125.99328083989501
+            ],
+            "end": [
+              1191.184251968504,
+              126.40661417322833
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "30",
+          "source": "29",
+          "target": "23",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              156.8555380577428,
+              229.46456692913387
+            ],
+            "end": [
+              187.9916010498688,
+              229.46456692913387
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "32",
+          "source": "23",
+          "target": "274",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              297.4371653543307,
+              229.46456692913387
+            ],
+            "end": [
+              330.3965354330709,
+              301.4381102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        }
+      ],
+      "warnings": [],
+      "slide_index": 1
+    },
+    {
+      "canvas": {
+        "width": 1280,
+        "height": 720,
+        "source_image": "Testing_slide2",
+        "diagram_type": "digital"
+      },
+      "nodes": [
+        {
+          "id": "26",
+          "type": "ellipse",
+          "bbox": [
+            139.38162729658794,
+            116.16377952755906,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "A",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "terminator",
+          "is_start": true,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "37",
+          "type": "rect",
+          "bbox": [
+            199.56188976377953,
+            106.85039370078741,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Send Invoice",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "23",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            635.3977952755905,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "System / Extract",
+          "color": "#ffffff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "24",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            197.7208398950131,
+            30.236220472440944,
+            437.09364829396327
+          ],
+          "text": "KRC",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "38",
+          "type": "rect",
+          "bbox": [
+            146.05732283464567,
+            594.3874015748031,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receive Invoice via Mail / Email",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "63"
+          ]
+        },
+        {
+          "id": "279",
+          "type": "rect",
+          "bbox": [
+            379.12304461942256,
+            292.2327559055118,
+            139.8769553805774,
+            38.4
+          ],
+          "text": "Verify Milestone Invoice against Goods Receipt for Payment Eligibility",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "286",
+          "type": "diamond",
+          "bbox": [
+            727.8223622047244,
+            217.205249343832,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "Milestone\nAchieved?",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "289",
+          "type": "rect",
+          "bbox": [
+            821.7802624671916,
+            204.36178477690288,
+            141.92356955380578,
+            25.958110236220474
+          ],
+          "text": "Hold till and Release after Milestone Achievement",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "2"
+          ]
+        },
+        {
+          "id": "307",
+          "type": "rect",
+          "bbox": [
+            635.4234120734908,
+            559.7152755905512,
+            148.47370078740158,
+            38.4
+          ],
+          "text": "Receive Payment Control Sheet and Payment Request Form",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "313",
+          "type": "rect",
+          "bbox": [
+            832.5886614173228,
+            594.3874015748031,
+            93.14708661417323,
+            37.79527559055118
+          ],
+          "text": "Process Payment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "336",
+          "type": "ellipse",
+          "bbox": [
+            1225.9357480314961,
+            574.1817322834646,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "End",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": true,
+          "notes_applied": []
+        },
+        {
+          "id": "2",
+          "type": "rect",
+          "bbox": [
+            754.4921784776903,
+            202.46309711286088,
+            59.27517060367454,
+            11.979947506561679
+          ],
+          "text": "No",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Project",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "3",
+          "type": "rect",
+          "bbox": [
+            754.4921784776903,
+            254.9779527559055,
+            59.27517060367454,
+            11.979947506561679
+          ],
+          "text": "Yes",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Project",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "18",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            103.07086614173228,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "Shipping\nSupplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "20",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            148.2942782152231,
+            94.48818897637796,
+            49.42656167979003
+          ],
+          "text": "Receiving Supplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "40",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            267.6419947506562,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Purchasing Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "41",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            338.6971128608924,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Quality Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "43",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            409.7522309711286,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Material Control",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "44",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            480.8073490813648,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Production Engineering",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "46",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            551.862467191601,
+            64.25196850393701,
+            82.95202099737533
+          ],
+          "text": "Accounting",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "47",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            197.72073490813648,
+            64.25196850393701,
+            69.92094488188977
+          ],
+          "text": "Project",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "11",
+          "type": "diamond",
+          "bbox": [
+            336.50278215223096,
+            106.59979002624672,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "Type of\nPayment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "60",
+          "type": "rect",
+          "bbox": [
+            382.601469816273,
+            170.40041994750655,
+            174.981312335958,
+            11.301207349081364
+          ],
+          "text": "Milestone\n(Advance Payment / Retention)",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "62",
+          "type": "rect",
+          "bbox": [
+            256.5623097112861,
+            168.34992125984252,
+            86.47685039370079,
+            13.351811023622048
+          ],
+          "text": "Milestone\n(Delivery)",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "63",
+          "type": "rect",
+          "bbox": [
+            160.02918635170604,
+            172.09459317585302,
+            78.63149606299213,
+            11.979947506561679
+          ],
+          "text": "Not Milestone",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "276",
+          "type": "rect",
+          "bbox": [
+            810.4847244094489,
+            292.1238845144357,
+            165.06488188976377,
+            38.4
+          ],
+          "text": "Create and Send Payment Control Sheet and Payment Request Form to Accounting",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "329",
+          "type": "rect",
+          "bbox": [
+            218.30435695538057,
+            292.2327559055118,
+            99.29900262467191,
+            38.4
+          ],
+          "text": "Receive Milestone Invoice via Email",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "62"
+          ]
+        },
+        {
+          "id": "355",
+          "type": "rect",
+          "bbox": [
+            390.26866141732285,
+            217.09805774278215,
+            140.83779527559057,
+            38.4
+          ],
+          "text": "Receive Milestone Invoice and Project Letter",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "60"
+          ]
+        },
+        {
+          "id": "356",
+          "type": "rect",
+          "bbox": [
+            563.9121259842519,
+            216.88367454068242,
+            140.83779527559057,
+            38.4
+          ],
+          "text": "Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "394",
+          "type": "rect",
+          "bbox": [
+            821.7802624671916,
+            237.19695538057744,
+            141.92356955380578,
+            25.958110236220474
+          ],
+          "text": "Sign for Approval of Payment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "3"
+          ]
+        },
+        {
+          "id": "445",
+          "type": "diamond",
+          "bbox": [
+            963.7038320209974,
+            594.7787926509186,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "If with\nCredit Memo",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "454",
+          "type": "rect",
+          "bbox": [
+            1068.4841994750657,
+            595.5552755905512,
+            93.14708661417323,
+            34.008608923884516
+          ],
+          "text": "Apply Credit for Future Invoices",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "27",
+          "source": "26",
+          "target": "37",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              158.27926509186352,
+              125.61259842519685
+            ],
+            "end": [
+              199.56188976377953,
+              125.74803149606299
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "45",
+          "source": "38",
+          "target": "313",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              245.3563254593176,
+              613.2850393700787
+            ],
+            "end": [
+              832.5886614173228,
+              613.2850393700787
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "287",
+          "source": "279",
+          "target": "276",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              519.0,
+              311.4327559055118
+            ],
+            "end": [
+              810.4847244094487,
+              311.3238845144357
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "291",
+          "source": "286",
+          "target": "289",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              784.5152755905511,
+              236.1028871391076
+            ],
+            "end": [
+              821.7802624671915,
+              217.34089238845144
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "294",
+          "source": "286",
+          "target": "394",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              784.5152755905511,
+              236.10288713910762
+            ],
+            "end": [
+              821.7802624671915,
+              250.176062992126
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "298",
+          "source": "289",
+          "target": "286",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              830.8771653543307,
+              279.0701312335958
+            ],
+            "end": [
+              818.0337007874016,
+              142.4969028871391
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "319",
+          "source": "307",
+          "target": "313",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              783.8971128608924,
+              578.9152755905512
+            ],
+            "end": [
+              832.5886614173229,
+              613.2850393700788
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "325",
+          "source": "313",
+          "target": "445",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              925.7357480314961,
+              613.2850393700787
+            ],
+            "end": [
+              963.7038320209974,
+              613.6764304461942
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "5",
+          "source": "37",
+          "target": "11",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              298.8608923884514,
+              125.74803149606299
+            ],
+            "end": [
+              336.50278215223096,
+              125.49742782152231
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "15",
+          "source": "11",
+          "target": "329",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              242.48272965879266,
+              169.8662467191601
+            ],
+            "end": [
+              390.3204199475066,
+              266.7615748031496
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "31",
+          "source": "11",
+          "target": "38",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              55.28199475065617,
+              284.8200524934383
+            ],
+            "end": [
+              505.2743307086614,
+              453.9624146981627
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "332",
+          "source": "329",
+          "target": "279",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              317.6033595800525,
+              311.4327559055118
+            ],
+            "end": [
+              379.12304461942256,
+              311.4327559055118
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "350",
+          "source": "11",
+          "target": "355",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              449.11989501312337,
+              132.82740157480316
+            ],
+            "end": [
+              376.4169028871391,
+              228.6657217847769
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "377",
+          "source": "355",
+          "target": "356",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              531.1064566929134,
+              236.29805774278213
+            ],
+            "end": [
+              563.912125984252,
+              236.0836745406824
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "380",
+          "source": "356",
+          "target": "286",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              704.7499212598425,
+              236.0836745406824
+            ],
+            "end": [
+              727.8223622047244,
+              236.1028871391076
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "396",
+          "source": "394",
+          "target": "276",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              892.7420472440945,
+              263.1550656167979
+            ],
+            "end": [
+              893.017217847769,
+              292.1238845144357
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "327",
+          "source": "276",
+          "target": "307",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              686.7430971128609,
+              353.44115485564305
+            ],
+            "end": [
+              915.9344881889764,
+              536.7981102362205
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "450",
+          "source": "445",
+          "target": "336",
+          "style": "solid",
+          "label": "No",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1020.3967454068242,
+              613.6764304461943
+            ],
+            "end": [
+              1225.9357480314961,
+              583.6305511811024
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "457",
+          "source": "445",
+          "target": "454",
+          "style": "solid",
+          "label": "Yes",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1020.3967454068242,
+              613.6764304461942
+            ],
+            "end": [
+              1068.4841994750657,
+              612.5595800524934
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "461",
+          "source": "454",
+          "target": "336",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1161.6312860892388,
+              612.5595800524935
+            ],
+            "end": [
+              1225.935748031496,
+              583.6305511811024
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        }
+      ],
+      "warnings": [],
+      "slide_index": 2
+    },
+    {
+      "canvas": {
+        "width": 1280,
+        "height": 720,
+        "source_image": "Testing_slide3",
+        "diagram_type": "digital"
+      },
+      "nodes": [
+        {
+          "id": "274",
+          "type": "rect",
+          "bbox": [
+            177.7659842519685,
+            286.29784776902886,
+            82.4,
+            37.79527559055118
+          ],
+          "text": "Contact Suppliers for Consignment Parts",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "26",
+          "type": "ellipse",
+          "bbox": [
+            137.9579002624672,
+            295.8074540682415,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "Start",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "terminator",
+          "is_start": true,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "13",
+          "type": "rect",
+          "bbox": [
+            244.91496062992127,
+            107.46887139107612,
+            66.34918635170604,
+            37.79527559055118
+          ],
+          "text": "Accept Requisition",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "15",
+          "type": "rect",
+          "bbox": [
+            277.42036745406824,
+            494.1434120734908,
+            107.31433070866142,
+            37.79527559055118
+          ],
+          "text": "Create Vendor Material Master for Additional Parts",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Production Engineering",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "17",
+          "type": "rect",
+          "bbox": [
+            292.77280839895013,
+            286.171968503937,
+            76.60944881889763,
+            37.79527559055118
+          ],
+          "text": "Notify PE to Update Network",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "37",
+          "type": "rect",
+          "bbox": [
+            572.2376902887139,
+            494.1434120734908,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Update WBS and BOM Assignment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Production Engineering",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "284",
+          "type": "rect",
+          "bbox": [
+            400.94089238845146,
+            286.29784776902886,
+            88.47979002624672,
+            37.79527559055118
+          ],
+          "text": "Create Purchase Order Manually",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "290",
+          "type": "ellipse",
+          "bbox": [
+            1109.0106036745408,
+            503.59223097112863,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "End",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Production Engineering",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": true,
+          "notes_applied": []
+        },
+        {
+          "id": "298",
+          "type": "can",
+          "bbox": [
+            302.73102362204725,
+            638.828031496063,
+            56.69291338582677,
+            30.236220472440944
+          ],
+          "text": "SAP",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "System / Extract",
+          "semantic_type": "data_object",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "299"
+          ]
+        },
+        {
+          "id": "299",
+          "type": "rect",
+          "bbox": [
+            292.77280839895013,
+            668.4360104986877,
+            76.60944881889763,
+            17.55685039370079
+          ],
+          "text": "Material Master",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "System / Extract",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "303",
+          "type": "can",
+          "bbox": [
+            552.0937532808399,
+            638.828031496063,
+            56.69291338582677,
+            30.236220472440944
+          ],
+          "text": "SAP",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "System / Extract",
+          "semantic_type": "data_object",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "304"
+          ]
+        },
+        {
+          "id": "304",
+          "type": "rect",
+          "bbox": [
+            542.1355380577428,
+            668.4360104986877,
+            76.60944881889763,
+            17.55685039370079
+          ],
+          "text": "WBS",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "System / Extract",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "305",
+          "type": "can",
+          "bbox": [
+            630.2465091863517,
+            638.828031496063,
+            56.69291338582677,
+            30.236220472440944
+          ],
+          "text": "SAP",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "System / Extract",
+          "semantic_type": "data_object",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "306"
+          ]
+        },
+        {
+          "id": "306",
+          "type": "rect",
+          "bbox": [
+            620.2882939632545,
+            668.4360104986877,
+            76.60944881889763,
+            17.55685039370079
+          ],
+          "text": "BOM",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "System / Extract",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "31",
+          "type": "rect",
+          "bbox": [
+            784.2668766404199,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Supplier Send Email Ready for PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "35",
+          "type": "rect",
+          "bbox": [
+            652.8851443569554,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Get\nAcknowledgement",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "45",
+          "type": "rect",
+          "bbox": [
+            923.6379002624672,
+            107.09564304461942,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Inbound Delivery No. Attached to Shipment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "47",
+          "type": "rect",
+          "bbox": [
+            521.5034120734908,
+            286.29784776902886,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "PO Approval with Supervisor  Manager",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "48",
+          "type": "rect",
+          "bbox": [
+            652.8851443569554,
+            286.29784776902886,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Send PO via Email to Supplier ​(shared NTP)​",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "51",
+          "type": "rect",
+          "bbox": [
+            784.2668766404199,
+            286.29784776902886,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Purchasing Send to Quality Team to Perform PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "62"
+          ]
+        },
+        {
+          "id": "52",
+          "type": "rect",
+          "bbox": [
+            912.2938582677166,
+            286.29784776902886,
+            121.98708661417322,
+            37.79527559055118
+          ],
+          "text": "Upon receipt of Packing list, Inbound Delivery No. Created by Purchasing dept.",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "56",
+          "type": "rect",
+          "bbox": [
+            1047.0300262467192,
+            284.425406824147,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receive Shipping Notification from Supplier",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "63"
+          ]
+        },
+        {
+          "id": "59",
+          "type": "rect",
+          "bbox": [
+            849.2342257217848,
+            356.7685039370079,
+            105.02719160104986,
+            37.79527559055118
+          ],
+          "text": "Quality Team Confirm Completion of PSI",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Quality Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "62"
+          ]
+        },
+        {
+          "id": "62",
+          "type": "rect",
+          "bbox": [
+            849.2342257217848,
+            395.3196850393701,
+            105.02719160104986,
+            41.529763779527556
+          ],
+          "text": "PSI Request\nPSI Inspection\nPSI ticket",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Material Control",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "257",
+          "type": "rect",
+          "bbox": [
+            1047.0300262467192,
+            322.9765879265092,
+            99.29900262467191,
+            11.979947506561679
+          ],
+          "text": "Freight Request",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "261",
+          "type": "rect",
+          "bbox": [
+            1047.0300262467192,
+            428.0275065616798,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receiving Process",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Material Control",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "270",
+          "type": "ellipse",
+          "bbox": [
+            1223.6512335958005,
+            437.4763254593176,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "End",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Material Control",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": true,
+          "notes_applied": []
+        },
+        {
+          "id": "291",
+          "type": "diamond",
+          "bbox": [
+            1068.0663517060368,
+            107.09564304461942,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "Ship\nTo?",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "63"
+          ]
+        },
+        {
+          "id": "327",
+          "type": "ellipse",
+          "bbox": [
+            1223.6512335958005,
+            161.20745406824147,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "C",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Receiving Supplier",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "334",
+          "type": "can",
+          "bbox": [
+            416.8343307086614,
+            638.828031496063,
+            56.69291338582677,
+            30.236220472440944
+          ],
+          "text": "SAP",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "System / Extract",
+          "semantic_type": "data_object",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "337"
+          ]
+        },
+        {
+          "id": "337",
+          "type": "rect",
+          "bbox": [
+            406.87601049868766,
+            668.4360104986877,
+            76.60944881889763,
+            17.55685039370079
+          ],
+          "text": "Purchase Order",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "System / Extract",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "2",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            635.3977952755905,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "System / Extract",
+          "color": "#ffffff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "11",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            103.07086614173228,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "Shipping\nSupplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "12",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            148.2942782152231,
+            94.48818897637796,
+            49.42656167979003
+          ],
+          "text": "Receiving Supplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "19",
+          "type": "ellipse",
+          "bbox": [
+            1223.6512335958005,
+            116.54446194225721,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "B",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "25",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            267.6419947506562,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Purchasing Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "27",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            338.6971128608924,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Quality Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "28",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            409.7522309711286,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Material Control",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "29",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            480.8073490813648,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Production Engineering",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "32",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            197.72073490813648,
+            64.25196850393701,
+            69.92094488188977
+          ],
+          "text": "Project",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "63",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            197.7208398950131,
+            30.236220472440944,
+            437.09364829396327
+          ],
+          "text": "KRC",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "266",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            551.862467191601,
+            64.25196850393701,
+            82.95202099737533
+          ],
+          "text": "Accounting",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "273",
+          "source": "26",
+          "target": "274",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              156.8555380577428,
+              305.2562729658793
+            ],
+            "end": [
+              177.76598425196852,
+              305.1954855643045
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "335",
+          "source": "274",
+          "target": "13",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              311.90614173228346,
+              219.30666666666667
+            ],
+            "end": [
+              151.9748031496063,
+              193.3576902887139
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "24",
+          "source": "17",
+          "target": "15",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              331.07758530183725,
+              323.9672440944882
+            ],
+            "end": [
+              331.07758530183725,
+              494.1434120734908
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "36",
+          "source": "15",
+          "target": "37",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              384.73469816272967,
+              513.0410498687664
+            ],
+            "end": [
+              572.2376902887139,
+              513.0410498687664
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "38",
+          "source": "37",
+          "target": "290",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              671.5366929133859,
+              513.0410498687664
+            ],
+            "end": [
+              1109.0106036745408,
+              513.0410498687664
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "42",
+          "source": "13",
+          "target": "17",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              311.2641469816273,
+              126.3665091863517
+            ],
+            "end": [
+              331.07758530183725,
+              286.171968503937
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "55",
+          "source": "284",
+          "target": "47",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              489.42068241469815,
+              305.1954855643045
+            ],
+            "end": [
+              521.5034120734908,
+              305.1954855643045
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "282",
+          "source": "17",
+          "target": "284",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              369.3822572178478,
+              305.0696062992126
+            ],
+            "end": [
+              400.94089238845146,
+              305.1954855643044
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "297",
+          "source": "15",
+          "target": "298",
+          "style": "dashed",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              331.07758530183725,
+              531.938687664042
+            ],
+            "end": [
+              331.0774803149606,
+              638.8280314960631
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "307",
+          "source": "37",
+          "target": "303",
+          "style": "dashed",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              547.7191601049868,
+              564.6598425196851
+            ],
+            "end": [
+              654.6085039370079,
+              606.10687664042
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "310",
+          "source": "37",
+          "target": "305",
+          "style": "dashed",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              693.6848293963255,
+              567.0304461942258
+            ],
+            "end": [
+              586.7954855643045,
+              603.7361679790026
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "39",
+          "source": "48",
+          "target": "35",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              702.5346981627297,
+              286.29784776902886
+            ],
+            "end": [
+              702.5346981627297,
+              144.8909186351706
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "40",
+          "source": "35",
+          "target": "31",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              752.1841469816274,
+              125.99328083989501
+            ],
+            "end": [
+              784.26687664042,
+              125.99328083989501
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "41",
+          "source": "31",
+          "target": "51",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              833.9164304461942,
+              144.8909186351706
+            ],
+            "end": [
+              833.9164304461942,
+              286.29784776902886
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "44",
+          "source": "45",
+          "target": "291",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1022.9369028871391,
+              125.99328083989501
+            ],
+            "end": [
+              1068.0663517060368,
+              125.99328083989501
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "46",
+          "source": "52",
+          "target": "45",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              973.2874540682415,
+              286.29784776902886
+            ],
+            "end": [
+              973.2874540682415,
+              144.8909186351706
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "57",
+          "source": "51",
+          "target": "59",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              867.3618897637795,
+              342.22068241469816
+            ],
+            "end": [
+              815.7888713910761,
+              357.5384776902887
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "256",
+          "source": "59",
+          "target": "52",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              954.2614173228346,
+              375.66614173228345
+            ],
+            "end": [
+              973.2874540682415,
+              324.09312335958003
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "262",
+          "source": "47",
+          "target": "48",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              620.8024146981627,
+              305.1954855643045
+            ],
+            "end": [
+              652.8851443569554,
+              305.1954855643045
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "264",
+          "source": "257",
+          "target": "261",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1096.6795800524935,
+              334.9565354330709
+            ],
+            "end": [
+              1096.6795800524935,
+              428.0275065616798
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "271",
+          "source": "261",
+          "target": "270",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1146.329028871391,
+              446.9251443569554
+            ],
+            "end": [
+              1223.6512335958005,
+              446.9251443569554
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "293",
+          "source": "291",
+          "target": "327",
+          "style": "solid",
+          "label": "Supplier",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1124.7592650918634,
+              125.99328083989501
+            ],
+            "end": [
+              1223.6512335958005,
+              170.65627296587925
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "294",
+          "source": "291",
+          "target": "56",
+          "style": "solid",
+          "label": "KRC",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1096.4128083989501,
+              144.8909186351706
+            ],
+            "end": [
+              1096.6795800524935,
+              284.425406824147
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "333",
+          "source": "284",
+          "target": "334",
+          "style": "dashed",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              445.1807874015748,
+              324.09312335958003
+            ],
+            "end": [
+              445.1807874015748,
+              638.828031496063
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "21",
+          "source": "45",
+          "target": "19",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1107.9181102362204,
+              -18.086194225721783
+            ],
+            "end": [
+              1098.4692913385827,
+              241.72640419947504
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        }
+      ],
+      "warnings": [],
+      "slide_index": 3
+    },
+    {
+      "canvas": {
+        "width": 1280,
+        "height": 720,
+        "source_image": "Testing_slide4",
+        "diagram_type": "digital"
+      },
+      "nodes": [
+        {
+          "id": "26",
+          "type": "ellipse",
+          "bbox": [
+            342.3991601049869,
+            166.12892388451445,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "C",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Receiving Supplier",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "11",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            103.07086614173228,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "Shipping\nSupplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "12",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            148.2942782152231,
+            94.48818897637796,
+            49.42656167979003
+          ],
+          "text": "Receiving Supplier",
+          "color": "#ffc78f",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "5",
+          "type": "rect",
+          "bbox": [
+            379.3148556430446,
+            156.68010498687664,
+            70.15212598425197,
+            37.79527559055118
+          ],
+          "text": "Receive Shipment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Receiving Supplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "19",
+          "type": "rect",
+          "bbox": [
+            470.82635170603675,
+            156.68010498687664,
+            77.70320209973754,
+            37.79527559055118
+          ],
+          "text": "Quality Check of Incoming Parts",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Receiving Supplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "29",
+          "type": "rect",
+          "bbox": [
+            570.8263517060367,
+            156.68010498687664,
+            77.70320209973754,
+            37.79527559055118
+          ],
+          "text": "Inform KRC",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Receiving Supplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "15"
+          ]
+        },
+        {
+          "id": "32",
+          "type": "rect",
+          "bbox": [
+            570.8263517060367,
+            271.84745406824146,
+            77.70320209973754,
+            37.79527559055118
+          ],
+          "text": "Receive Confirmation",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "53",
+          "type": "ellipse",
+          "bbox": [
+            139.38162729658794,
+            116.16377952755906,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "B",
+          "color": "",
+          "confidence": 1.0,
+          "role": "off_page",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "58",
+          "type": "rect",
+          "bbox": [
+            213.16188976377953,
+            106.85039370078741,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Send Invoice",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "13",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            635.3977952755905,
+            94.48818897637796,
+            45.354330708661415
+          ],
+          "text": "System / Extract",
+          "color": "#ffffff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "15",
+          "type": "rect",
+          "bbox": [
+            35.1496062992126,
+            197.7208398950131,
+            30.236220472440944,
+            437.09364829396327
+          ],
+          "text": "KRC",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "42",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            267.6419947506562,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Purchasing Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "44",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            338.6971128608924,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Quality Department",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "45",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            409.7522309711286,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Material Control",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "46",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            480.8073490813648,
+            64.25196850393701,
+            71.05511811023622
+          ],
+          "text": "Production Engineering",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "47",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            197.72073490813648,
+            64.25196850393701,
+            69.92094488188977
+          ],
+          "text": "Project",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "49",
+          "type": "rect",
+          "bbox": [
+            65.38582677165354,
+            551.862467191601,
+            64.25196850393701,
+            82.95202099737533
+          ],
+          "text": "Accounting",
+          "color": "#be82ff",
+          "confidence": 1.0,
+          "role": "lane",
+          "lane": "",
+          "semantic_type": "",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "446",
+          "type": "rect",
+          "bbox": [
+            133.22918635170603,
+            594.3874015748031,
+            99.29900262467191,
+            37.79527559055118
+          ],
+          "text": "Receive Invoice via Mail / Email",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "467"
+          ]
+        },
+        {
+          "id": "448",
+          "type": "rect",
+          "bbox": [
+            846.1507611548557,
+            297.17826771653546,
+            139.8769553805774,
+            38.4
+          ],
+          "text": "Verify Milestone Invoice against Confirmation for Payment Eligibility",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "449",
+          "type": "diamond",
+          "bbox": [
+            1002.8282414698162,
+            217.205249343832,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "Milestone\nAchieved?",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "451",
+          "type": "rect",
+          "bbox": [
+            1096.7861417322836,
+            204.36178477690288,
+            141.92356955380578,
+            25.958110236220474
+          ],
+          "text": "Hold till and Release after Milestone Achievement",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "455",
+          "type": "rect",
+          "bbox": [
+            635.4234120734908,
+            559.7152755905512,
+            148.47370078740158,
+            38.4
+          ],
+          "text": "Receive Payment Control Sheet and Payment Request Form",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "456",
+          "type": "rect",
+          "bbox": [
+            832.5886614173228,
+            594.3874015748031,
+            93.14708661417323,
+            37.79527559055118
+          ],
+          "text": "Process Payment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "459",
+          "type": "ellipse",
+          "bbox": [
+            1225.9357480314961,
+            574.1817322834646,
+            18.89763779527559,
+            18.89763779527559
+          ],
+          "text": "End",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "terminator",
+          "is_start": false,
+          "is_end": true,
+          "notes_applied": []
+        },
+        {
+          "id": "462",
+          "type": "diamond",
+          "bbox": [
+            336.50278215223096,
+            106.59979002624672,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "Type of\nPayment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Shipping\nSupplier",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "465",
+          "type": "rect",
+          "bbox": [
+            657.6073490813649,
+            170.40041994750655,
+            174.981312335958,
+            11.301207349081364
+          ],
+          "text": "Milestone\n(Advance Payment / Retention)",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "466",
+          "type": "rect",
+          "bbox": [
+            223.56293963254592,
+            166.40430446194225,
+            86.47685039370079,
+            13.351811023622048
+          ],
+          "text": "Milestone\n(Delivery)",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "467",
+          "type": "rect",
+          "bbox": [
+            147.74719160104988,
+            165.69123359580053,
+            78.63149606299213,
+            11.979947506561679
+          ],
+          "text": "Not Milestone",
+          "color": "",
+          "confidence": 1.0,
+          "role": "annotation",
+          "lane": "Receiving Supplier",
+          "semantic_type": "annotation",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "468",
+          "type": "rect",
+          "bbox": [
+            1085.4906036745406,
+            297.17826771653546,
+            165.06488188976377,
+            38.4
+          ],
+          "text": "Create and Send Payment Control Sheet and Payment Request Form to Accounting",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "469",
+          "type": "rect",
+          "bbox": [
+            200.59958005249345,
+            297.17826771653546,
+            99.29900262467191,
+            38.4
+          ],
+          "text": "Receive Milestone Invoice via Email",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Purchasing Department",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "466"
+          ]
+        },
+        {
+          "id": "472",
+          "type": "rect",
+          "bbox": [
+            665.2745406824147,
+            217.09805774278215,
+            140.83779527559057,
+            38.4
+          ],
+          "text": "Receive Milestone Invoice and Project Letter",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": [
+            "465"
+          ]
+        },
+        {
+          "id": "473",
+          "type": "rect",
+          "bbox": [
+            838.9180052493439,
+            216.88367454068242,
+            140.83779527559057,
+            38.4
+          ],
+          "text": "Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "476",
+          "type": "rect",
+          "bbox": [
+            1096.7861417322836,
+            237.19695538057744,
+            141.92356955380578,
+            25.958110236220474
+          ],
+          "text": "Sign for Approval of Payment",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Project",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "479",
+          "type": "diamond",
+          "bbox": [
+            963.7038320209974,
+            594.7787926509186,
+            56.69291338582677,
+            37.79527559055118
+          ],
+          "text": "If with\nCredit Memo",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "decision",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        },
+        {
+          "id": "483",
+          "type": "rect",
+          "bbox": [
+            1068.4841994750657,
+            595.5552755905512,
+            93.14708661417323,
+            34.008608923884516
+          ],
+          "text": "Apply Credit for Future Invoices",
+          "color": "",
+          "confidence": 1.0,
+          "role": "step",
+          "lane": "Accounting",
+          "semantic_type": "task",
+          "is_start": false,
+          "is_end": false,
+          "notes_applied": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "273",
+          "source": "26",
+          "target": "5",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              361.29679790026245,
+              175.57774278215223
+            ],
+            "end": [
+              379.3148556430446,
+              175.57774278215223
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "20",
+          "source": "5",
+          "target": "19",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              449.4669816272966,
+              175.57774278215223
+            ],
+            "end": [
+              470.82635170603675,
+              175.57774278215223
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "30",
+          "source": "19",
+          "target": "29",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              548.5295538057743,
+              175.57774278215223
+            ],
+            "end": [
+              570.8263517060368,
+              175.57774278215223
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "54",
+          "source": "53",
+          "target": "58",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              158.27926509186352,
+              125.61259842519685
+            ],
+            "end": [
+              213.16188976377953,
+              125.74803149606299
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "63",
+          "source": "58",
+          "target": "462",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              312.46089238845144,
+              125.74803149606299
+            ],
+            "end": [
+              336.50278215223096,
+              125.49742782152231
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "318",
+          "source": "32",
+          "target": "448",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              648.5295538057743,
+              290.7450918635171
+            ],
+            "end": [
+              846.1507611548557,
+              316.37826771653545
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "447",
+          "source": "446",
+          "target": "456",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              232.52818897637795,
+              613.2850393700787
+            ],
+            "end": [
+              832.5886614173228,
+              613.2850393700787
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "450",
+          "source": "448",
+          "target": "468",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              986.0277165354331,
+              316.37826771653545
+            ],
+            "end": [
+              1085.4906036745408,
+              316.37826771653545
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "452",
+          "source": "449",
+          "target": "451",
+          "style": "solid",
+          "label": "No",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1059.521154855643,
+              236.1028871391076
+            ],
+            "end": [
+              1096.7861417322836,
+              217.34089238845144
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "453",
+          "source": "449",
+          "target": "476",
+          "style": "solid",
+          "label": "Yes",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1059.521154855643,
+              236.10288713910762
+            ],
+            "end": [
+              1096.7861417322836,
+              250.176062992126
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "454",
+          "source": "451",
+          "target": "449",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1105.8830446194227,
+              279.0701312335958
+            ],
+            "end": [
+              1093.0395800524934,
+              142.4969028871391
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "457",
+          "source": "455",
+          "target": "456",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              783.8971128608924,
+              578.9152755905512
+            ],
+            "end": [
+              832.5886614173229,
+              613.2850393700788
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "458",
+          "source": "456",
+          "target": "479",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              925.7357480314961,
+              613.2850393700787
+            ],
+            "end": [
+              963.7038320209974,
+              613.6764304461942
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "463",
+          "source": "462",
+          "target": "469",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              231.15758530183726,
+              163.48661417322833
+            ],
+            "end": [
+              383.94078740157477,
+              278.08671916010496
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "464",
+          "source": "462",
+          "target": "446",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              48.867926509186354,
+              278.4059842519685
+            ],
+            "end": [
+              498.8602624671916,
+              460.3764829396325
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "470",
+          "source": "469",
+          "target": "448",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              299.89858267716534,
+              316.37826771653545
+            ],
+            "end": [
+              846.1507611548557,
+              316.37826771653545
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "474",
+          "source": "472",
+          "target": "473",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              806.1123359580052,
+              236.29805774278213
+            ],
+            "end": [
+              838.9180052493439,
+              236.0836745406824
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "475",
+          "source": "473",
+          "target": "449",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              979.7558005249343,
+              236.0836745406824
+            ],
+            "end": [
+              1002.8282414698162,
+              236.1028871391076
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "477",
+          "source": "476",
+          "target": "468",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1167.7479265091863,
+              263.1550656167979
+            ],
+            "end": [
+              1168.0230971128608,
+              297.17826771653546
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "478",
+          "source": "468",
+          "target": "455",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              826.7732283464567,
+              218.46530183727035
+            ],
+            "end": [
+              1050.9102362204724,
+              676.8281364829396
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "482",
+          "source": "479",
+          "target": "459",
+          "style": "solid",
+          "label": "No",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1020.3967454068242,
+              613.6764304461943
+            ],
+            "end": [
+              1225.9357480314961,
+              583.6305511811024
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "484",
+          "source": "479",
+          "target": "483",
+          "style": "solid",
+          "label": "Yes",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1020.3967454068242,
+              613.6764304461942
+            ],
+            "end": [
+              1068.4841994750657,
+              612.5595800524934
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "485",
+          "source": "483",
+          "target": "459",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              1161.6312860892388,
+              612.5595800524935
+            ],
+            "end": [
+              1225.935748031496,
+              583.6305511811024
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        },
+        {
+          "id": "43",
+          "source": "29",
+          "target": "32",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              609.6780052493439,
+              194.4753805774278
+            ],
+            "end": [
+              609.6780052493439,
+              271.84745406824146
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "straight",
+          "source_verified": true
+        },
+        {
+          "id": "471",
+          "source": "462",
+          "target": "472",
+          "style": "solid",
+          "label": "",
+          "directed": true,
+          "endpoints": {
+            "start": [
+              393.19569553805775,
+              125.49742782152231
+            ],
+            "end": [
+              735.6934383202099,
+              217.09805774278215
+            ]
+          },
+          "confidence": 1.0,
+          "needs_review": false,
+          "verification": "geometry_confirmed",
+          "connector_type": "orthogonal",
+          "source_verified": true
+        }
+      ],
+      "warnings": [],
+      "slide_index": 4
+    }
+  ],
+  "cross_slide_edges": [
+    {
+      "label": "C",
+      "from_slide": 3,
+      "from_node": "327",
+      "to_slide": 4,
+      "to_node": "26"
+    },
+    {
+      "label": "B",
+      "from_slide": 3,
+      "from_node": "19",
+      "to_slide": 4,
+      "to_node": "53"
+    },
+    {
+      "label": "A",
+      "from_slide": 1,
+      "from_node": "7",
+      "to_slide": 2,
+      "to_node": "26"
+    }
+  ],
+  "legend": {
+    "PSI": "Pre-Shipment Inspection",
+    "MRP": "Material Requirements Planning",
+    "PRs": "Purchase Requisitions",
+    "NTP": "Notice to Proceed",
+    "KRC": "Key Reference Code",
+    "WBS": "Work Breakdown Structure",
+    "BOM": "Bill of Materials",
+    "PO": "Purchase Order",
+    "PE": "Production Engineering"
+  },
+  "handoffs": [
+    {
+      "slide_index": 1,
+      "edge_id": "52",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Shipping notification sent"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "10",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Shipping\nSupplier",
+      "trigger": "PO emailed to supplier"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "46",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Supplier confirms ready for PSI"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "20",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Shipping\nSupplier",
+      "trigger": "Delivery number created"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "342",
+      "from_lane": "Purchasing Department",
+      "to_lane": "System / Extract",
+      "trigger": "PO entered into SAP"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "261",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Quality Department",
+      "trigger": "Request sent to perform PSI"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "59",
+      "from_lane": "Quality Department",
+      "to_lane": "Purchasing Department",
+      "trigger": "PSI completion confirmed"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "357",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Material Control",
+      "trigger": "Shipping notification received"
+    },
+    {
+      "slide_index": 1,
+      "edge_id": "32",
+      "from_lane": "Project",
+      "to_lane": "Purchasing Department",
+      "trigger": "PO submitted for approval"
+    },
+    {
+      "slide_index": 2,
+      "edge_id": "15",
+      "from_lane": "Shipping Supplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Delivery milestone invoice received"
+    },
+    {
+      "slide_index": 2,
+      "edge_id": "31",
+      "from_lane": "Shipping Supplier",
+      "to_lane": "Accounting",
+      "trigger": "Non-milestone invoice sent directly"
+    },
+    {
+      "slide_index": 2,
+      "edge_id": "350",
+      "from_lane": "Shipping Supplier",
+      "to_lane": "Project",
+      "trigger": "Advance payment or retention milestone"
+    },
+    {
+      "slide_index": 2,
+      "edge_id": "396",
+      "from_lane": "Project",
+      "to_lane": "Purchasing Department",
+      "trigger": "Payment approval signed by project"
+    },
+    {
+      "slide_index": 2,
+      "edge_id": "327",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Accounting",
+      "trigger": "Payment control sheet forwarded"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "335",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Shipping\nSupplier",
+      "trigger": "Requisition sent to supplier"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "24",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Production Engineering",
+      "trigger": "PE notified to update network"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "42",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Requisition accepted by supplier"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "297",
+      "from_lane": "Production Engineering",
+      "to_lane": "System / Extract",
+      "trigger": "Material master created in SAP"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "307",
+      "from_lane": "Production Engineering",
+      "to_lane": "System / Extract",
+      "trigger": "WBS assignment updated in SAP"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "310",
+      "from_lane": "Production Engineering",
+      "to_lane": "System / Extract",
+      "trigger": "BOM assignment updated in SAP"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "39",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Shipping\nSupplier",
+      "trigger": "PO emailed to supplier"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "41",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Supplier confirms ready for PSI"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "46",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Shipping\nSupplier",
+      "trigger": "Delivery number sent to supplier"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "57",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Quality Department",
+      "trigger": "PSI request sent to quality"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "256",
+      "from_lane": "Quality Department",
+      "to_lane": "Purchasing Department",
+      "trigger": "PSI completion confirmed to purchasing"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "264",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Material Control",
+      "trigger": "Freight request sent for receiving"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "294",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Shipment routed to KRC"
+    },
+    {
+      "slide_index": 3,
+      "edge_id": "333",
+      "from_lane": "Purchasing Department",
+      "to_lane": "System / Extract",
+      "trigger": "PO created in SAP"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "463",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "Milestone invoice payment type selected"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "464",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Accounting",
+      "trigger": "Non-milestone invoice submitted directly"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "477",
+      "from_lane": "Project",
+      "to_lane": "Purchasing Department",
+      "trigger": "Payment approval signed off"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "478",
+      "from_lane": "Purchasing Department",
+      "to_lane": "Accounting",
+      "trigger": "Payment control sheet forwarded"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "43",
+      "from_lane": "Receiving Supplier",
+      "to_lane": "Purchasing Department",
+      "trigger": "KRC informed of quality check"
+    },
+    {
+      "slide_index": 4,
+      "edge_id": "471",
+      "from_lane": "Shipping\nSupplier",
+      "to_lane": "Project",
+      "trigger": "Milestone invoice with project letter"
+    }
+  ],
+  "cycles": [
+    {
+      "slide_index": 2,
+      "node_ids": [
+        "289",
+        "286"
+      ],
+      "purpose": "Recheck milestone status after hold period"
+    },
+    {
+      "slide_index": 4,
+      "node_ids": [
+        "451",
+        "449"
+      ],
+      "purpose": "Re-check milestone achievement after holding payment"
+    }
+  ],
+  "narrative": "1. The process starts in the Project lane, where a Purchase Order (PO) is created manually based on the Master Project Plan for FMI, while the Purchasing Department separately creates a manual PO for rejections.\n2. Purchasing routes the PO through Supervisor approval and emails it to the Shipping Supplier along with a shared Notice to Proceed (NTP).\n3. The Shipping Supplier emails confirmation of readiness for Pre-Shipment Inspection (PSI), and Purchasing acknowledges receipt.\n4. Purchasing sends the request to the Quality Department, which performs and confirms completion of the PSI.\n5. The Shipping Supplier issues a shipping notification; Purchasing receives it, attaches an Inbound Delivery Number to the shipment, and records the PO in SAP.\n6. Material Control executes the Receiving Process and the flow ends, with terminator \"A\" carrying the process to slide 2 for payment.\n7. On slide 2, the Shipping Supplier lane decides the Type of Payment: non-milestone invoices go directly to Accounting, while milestone invoices route through Purchasing and Project.\n8. For milestone invoices, Purchasing verifies against the Goods Receipt while Project receives the invoice with a Project Letter, checks it against the Milestone Achievement Checklist, and holds payment until the milestone is achieved.\n9. Once Project signs approval, Purchasing sends a Payment Control Sheet and Payment Request Form to Accounting, which processes payment (applying a Credit Memo where applicable) and the flow ends.\n10. In a parallel track on slide 3, Purchasing contacts suppliers for consignment parts and the Shipping Supplier accepts the requisition.\n11. Purchasing notifies Production Engineering (PE) to update the network; PE creates a Vendor Material Master for the additional parts and updates the Work Breakdown Structure (WBS) and Bill of Materials (BOM) assignment in SAP, ending that sub-branch.\n12. Purchasing creates a new PO manually in SAP, and the PSI cycle repeats: the Shipping Supplier confirms readiness, Purchasing acknowledges, Quality confirms PSI completion, and an Inbound Delivery Number is attached to the shipment.\n13. Purchasing submits a Freight Request, and the Shipping Supplier decides where to Ship To, routing the shipment either to the Receiving Supplier (terminator \"C\") or through Material Control's Receiving Process to end the flow.\n14. Terminators \"B\" (Shipping Supplier) and \"C\" (Receiving Supplier) both carry the process forward to slide 4.\n15. On slide 4, the Receiving Supplier receives the shipment, performs a Quality Check of incoming parts, and informs the Key Reference Code (KRC) contact, prompting Purchasing to receive confirmation.\n16. Via link \"B,\" the Shipping Supplier sends an invoice to Accounting, and the Type of Payment decision again splits milestone versus non-milestone handling.\n17. For milestone invoices, Purchasing verifies against the Confirmation, Project verifies the invoice, Project Letter, and Milestone Achievement Checklist, holds payment until the milestone is achieved, and signs approval.\n18. Purchasing sends the Payment Control Sheet and Payment Request Form to Accounting, which processes payment, applies credit for future invoices if a Credit Memo applies, and the process ends."
+}

@@ -1,0 +1,2308 @@
+{
+  "nodes": [
+    {
+      "id": "1.333",
+      "label": "Supplier Send Email Ready for PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.9",
+      "label": "Get\nAcknowledgement",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.270",
+      "label": "Shipping Notification",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.19",
+      "label": "Inbound Delivery No. Attached to Shipment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.340",
+      "label": "SAP",
+      "shape": "can",
+      "semantic_type": "data_object",
+      "lane": "System / Extract",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.341",
+      "label": "Purchase Order",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "System / Extract",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.272",
+      "label": "PO Created Manually Based on Master Project Plan for Rejections",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.274",
+      "label": "PO Approval by  Supervisor",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.285",
+      "label": "Send PO via Email to Supplier (shared NTP)",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.338",
+      "label": "Purchasing Send to Quality Team to Perform PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.347",
+      "label": "Upon receipt of Packing List, Inbound, Delivery No. Created by Purchasing dept.",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.43",
+      "label": "Receive Shipping Notification from Supplier",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.262",
+      "label": "Quality Team Confirm Completion of PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Quality Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.3",
+      "label": "MRP not considered\nNo PRs",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.44",
+      "label": "PSI Request\nPSI Inspection\nPSI ticket",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Quality Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.276",
+      "label": "Freight Request",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.283",
+      "label": "Receiving Process",
+      "shape": "rect",
+      "semantic_type": "subprocess",
+      "lane": "Material Control",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.26",
+      "label": "Start",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Purchasing Department",
+      "slide": 1,
+      "is_start": true,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.58",
+      "label": "Purchasing Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.60",
+      "label": "Quality Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.61",
+      "label": "Material Control",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.63",
+      "label": "Production Engineering",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.25",
+      "label": "End",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Material Control",
+      "slide": 1,
+      "is_start": false,
+      "is_end": true,
+      "role": "step"
+    },
+    {
+      "id": "1.2",
+      "label": "Accounting",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.7",
+      "label": "A",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Shipping\nSupplier",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "1.13",
+      "label": "Shipping\nSupplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.15",
+      "label": "Receiving Supplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.17",
+      "label": "Project",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.23",
+      "label": "PO Created Manually Based on Master Project Plan for FMI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.24",
+      "label": "MRP not considered\nNo PRs",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Project",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.29",
+      "label": "Start",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Project",
+      "slide": 1,
+      "is_start": true,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "1.56",
+      "label": "System / Extract",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "1.57",
+      "label": "KRC",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "1.256",
+      "label": "Accounting",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 1,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.26",
+      "label": "A",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Shipping\nSupplier",
+      "slide": 2,
+      "is_start": true,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "2.37",
+      "label": "Send Invoice",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.23",
+      "label": "System / Extract",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.24",
+      "label": "KRC",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.38",
+      "label": "Receive Invoice via Mail / Email",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.279",
+      "label": "Verify Milestone Invoice against Goods Receipt for Payment Eligibility",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.286",
+      "label": "Milestone\nAchieved?",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.289",
+      "label": "Hold till and Release after Milestone Achievement",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.307",
+      "label": "Receive Payment Control Sheet and Payment Request Form",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.313",
+      "label": "Process Payment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.336",
+      "label": "End",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": true,
+      "role": "step"
+    },
+    {
+      "id": "2.2",
+      "label": "No",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.3",
+      "label": "Yes",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.18",
+      "label": "Shipping\nSupplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.20",
+      "label": "Receiving Supplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.40",
+      "label": "Purchasing Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.41",
+      "label": "Quality Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.43",
+      "label": "Material Control",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.44",
+      "label": "Production Engineering",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.46",
+      "label": "Accounting",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.47",
+      "label": "Project",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "2.11",
+      "label": "Type of\nPayment",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Shipping\nSupplier",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.60",
+      "label": "Milestone\n(Advance Payment / Retention)",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.62",
+      "label": "Milestone\n(Delivery)",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.63",
+      "label": "Not Milestone",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "2.276",
+      "label": "Create and Send Payment Control Sheet and Payment Request Form to Accounting",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.329",
+      "label": "Receive Milestone Invoice via Email",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.355",
+      "label": "Receive Milestone Invoice and Project Letter",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.356",
+      "label": "Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.394",
+      "label": "Sign for Approval of Payment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.445",
+      "label": "If with\nCredit Memo",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "2.454",
+      "label": "Apply Credit for Future Invoices",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 2,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.274",
+      "label": "Contact Suppliers for Consignment Parts",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.26",
+      "label": "Start",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": true,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.13",
+      "label": "Accept Requisition",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.15",
+      "label": "Create Vendor Material Master for Additional Parts",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Production Engineering",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.17",
+      "label": "Notify PE to Update Network",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.37",
+      "label": "Update WBS and BOM Assignment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Production Engineering",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.284",
+      "label": "Create Purchase Order Manually",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.290",
+      "label": "End",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Production Engineering",
+      "slide": 3,
+      "is_start": false,
+      "is_end": true,
+      "role": "step"
+    },
+    {
+      "id": "3.298",
+      "label": "SAP",
+      "shape": "can",
+      "semantic_type": "data_object",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.299",
+      "label": "Material Master",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.303",
+      "label": "SAP",
+      "shape": "can",
+      "semantic_type": "data_object",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.304",
+      "label": "WBS",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.305",
+      "label": "SAP",
+      "shape": "can",
+      "semantic_type": "data_object",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.306",
+      "label": "BOM",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.31",
+      "label": "Supplier Send Email Ready for PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.35",
+      "label": "Get\nAcknowledgement",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.45",
+      "label": "Inbound Delivery No. Attached to Shipment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.47",
+      "label": "PO Approval with Supervisor  Manager",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.48",
+      "label": "Send PO via Email to Supplier ​(shared NTP)​",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.51",
+      "label": "Purchasing Send to Quality Team to Perform PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.52",
+      "label": "Upon receipt of Packing list, Inbound Delivery No. Created by Purchasing dept.",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.56",
+      "label": "Receive Shipping Notification from Supplier",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.59",
+      "label": "Quality Team Confirm Completion of PSI",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Quality Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.62",
+      "label": "PSI Request\nPSI Inspection\nPSI ticket",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Material Control",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.257",
+      "label": "Freight Request",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.261",
+      "label": "Receiving Process",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Material Control",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.270",
+      "label": "End",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Material Control",
+      "slide": 3,
+      "is_start": false,
+      "is_end": true,
+      "role": "step"
+    },
+    {
+      "id": "3.291",
+      "label": "Ship\nTo?",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.327",
+      "label": "C",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Receiving Supplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "3.334",
+      "label": "SAP",
+      "shape": "can",
+      "semantic_type": "data_object",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "3.337",
+      "label": "Purchase Order",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "System / Extract",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.2",
+      "label": "System / Extract",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.11",
+      "label": "Shipping\nSupplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.12",
+      "label": "Receiving Supplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.19",
+      "label": "B",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Shipping\nSupplier",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "3.25",
+      "label": "Purchasing Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.27",
+      "label": "Quality Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.28",
+      "label": "Material Control",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.29",
+      "label": "Production Engineering",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.32",
+      "label": "Project",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "3.63",
+      "label": "KRC",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "3.266",
+      "label": "Accounting",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 3,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.26",
+      "label": "C",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "4.11",
+      "label": "Shipping\nSupplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.12",
+      "label": "Receiving Supplier",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.5",
+      "label": "Receive Shipment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.19",
+      "label": "Quality Check of Incoming Parts",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.29",
+      "label": "Inform KRC",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.32",
+      "label": "Receive Confirmation",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.53",
+      "label": "B",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Shipping\nSupplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "off_page"
+    },
+    {
+      "id": "4.58",
+      "label": "Send Invoice",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Shipping\nSupplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.13",
+      "label": "System / Extract",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.15",
+      "label": "KRC",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "4.42",
+      "label": "Purchasing Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.44",
+      "label": "Quality Department",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.45",
+      "label": "Material Control",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.46",
+      "label": "Production Engineering",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.47",
+      "label": "Project",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.49",
+      "label": "Accounting",
+      "shape": "rect",
+      "semantic_type": "",
+      "lane": "",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "lane"
+    },
+    {
+      "id": "4.446",
+      "label": "Receive Invoice via Mail / Email",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.448",
+      "label": "Verify Milestone Invoice against Confirmation for Payment Eligibility",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.449",
+      "label": "Milestone\nAchieved?",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Project",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.451",
+      "label": "Hold till and Release after Milestone Achievement",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.455",
+      "label": "Receive Payment Control Sheet and Payment Request Form",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.456",
+      "label": "Process Payment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.459",
+      "label": "End",
+      "shape": "ellipse",
+      "semantic_type": "terminator",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": true,
+      "role": "step"
+    },
+    {
+      "id": "4.462",
+      "label": "Type of\nPayment",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Shipping\nSupplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.465",
+      "label": "Milestone\n(Advance Payment / Retention)",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "4.466",
+      "label": "Milestone\n(Delivery)",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "4.467",
+      "label": "Not Milestone",
+      "shape": "rect",
+      "semantic_type": "annotation",
+      "lane": "Receiving Supplier",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "annotation"
+    },
+    {
+      "id": "4.468",
+      "label": "Create and Send Payment Control Sheet and Payment Request Form to Accounting",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.469",
+      "label": "Receive Milestone Invoice via Email",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Purchasing Department",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.472",
+      "label": "Receive Milestone Invoice and Project Letter",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.473",
+      "label": "Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.476",
+      "label": "Sign for Approval of Payment",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Project",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.479",
+      "label": "If with\nCredit Memo",
+      "shape": "diamond",
+      "semantic_type": "decision",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    },
+    {
+      "id": "4.483",
+      "label": "Apply Credit for Future Invoices",
+      "shape": "rect",
+      "semantic_type": "task",
+      "lane": "Accounting",
+      "slide": 4,
+      "is_start": false,
+      "is_end": false,
+      "role": "step"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1.52",
+      "source": "1.270",
+      "target": "1.43",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.10",
+      "source": "1.285",
+      "target": "1.9",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.16",
+      "source": "1.9",
+      "target": "1.333",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.46",
+      "source": "1.333",
+      "target": "1.338",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.6",
+      "source": "1.19",
+      "target": "1.270",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.20",
+      "source": "1.347",
+      "target": "1.19",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.342",
+      "source": "1.272",
+      "target": "1.340",
+      "label": "",
+      "style": "dashed",
+      "slide": 1
+    },
+    {
+      "id": "1.273",
+      "source": "1.272",
+      "target": "1.274",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.261",
+      "source": "1.338",
+      "target": "1.262",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.59",
+      "source": "1.262",
+      "target": "1.347",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.335",
+      "source": "1.274",
+      "target": "1.285",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.357",
+      "source": "1.43",
+      "target": "1.283",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.27",
+      "source": "1.26",
+      "target": "1.272",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.28",
+      "source": "1.283",
+      "target": "1.25",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.5",
+      "source": "1.270",
+      "target": "1.7",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.30",
+      "source": "1.29",
+      "target": "1.23",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "1.32",
+      "source": "1.23",
+      "target": "1.274",
+      "label": "",
+      "style": "solid",
+      "slide": 1
+    },
+    {
+      "id": "2.27",
+      "source": "2.26",
+      "target": "2.37",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.45",
+      "source": "2.38",
+      "target": "2.313",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.287",
+      "source": "2.279",
+      "target": "2.276",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.291",
+      "source": "2.286",
+      "target": "2.289",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.294",
+      "source": "2.286",
+      "target": "2.394",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.298",
+      "source": "2.289",
+      "target": "2.286",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.319",
+      "source": "2.307",
+      "target": "2.313",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.325",
+      "source": "2.313",
+      "target": "2.445",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.5",
+      "source": "2.37",
+      "target": "2.11",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.15",
+      "source": "2.11",
+      "target": "2.329",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.31",
+      "source": "2.11",
+      "target": "2.38",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.332",
+      "source": "2.329",
+      "target": "2.279",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.350",
+      "source": "2.11",
+      "target": "2.355",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.377",
+      "source": "2.355",
+      "target": "2.356",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.380",
+      "source": "2.356",
+      "target": "2.286",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.396",
+      "source": "2.394",
+      "target": "2.276",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.327",
+      "source": "2.276",
+      "target": "2.307",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.450",
+      "source": "2.445",
+      "target": "2.336",
+      "label": "No",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.457",
+      "source": "2.445",
+      "target": "2.454",
+      "label": "Yes",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "2.461",
+      "source": "2.454",
+      "target": "2.336",
+      "label": "",
+      "style": "solid",
+      "slide": 2
+    },
+    {
+      "id": "3.273",
+      "source": "3.26",
+      "target": "3.274",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.335",
+      "source": "3.274",
+      "target": "3.13",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.24",
+      "source": "3.17",
+      "target": "3.15",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.36",
+      "source": "3.15",
+      "target": "3.37",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.38",
+      "source": "3.37",
+      "target": "3.290",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.42",
+      "source": "3.13",
+      "target": "3.17",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.55",
+      "source": "3.284",
+      "target": "3.47",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.282",
+      "source": "3.17",
+      "target": "3.284",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.297",
+      "source": "3.15",
+      "target": "3.298",
+      "label": "",
+      "style": "dashed",
+      "slide": 3
+    },
+    {
+      "id": "3.307",
+      "source": "3.37",
+      "target": "3.303",
+      "label": "",
+      "style": "dashed",
+      "slide": 3
+    },
+    {
+      "id": "3.310",
+      "source": "3.37",
+      "target": "3.305",
+      "label": "",
+      "style": "dashed",
+      "slide": 3
+    },
+    {
+      "id": "3.39",
+      "source": "3.48",
+      "target": "3.35",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.40",
+      "source": "3.35",
+      "target": "3.31",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.41",
+      "source": "3.31",
+      "target": "3.51",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.44",
+      "source": "3.45",
+      "target": "3.291",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.46",
+      "source": "3.52",
+      "target": "3.45",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.57",
+      "source": "3.51",
+      "target": "3.59",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.256",
+      "source": "3.59",
+      "target": "3.52",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.262",
+      "source": "3.47",
+      "target": "3.48",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.264",
+      "source": "3.257",
+      "target": "3.261",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.271",
+      "source": "3.261",
+      "target": "3.270",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.293",
+      "source": "3.291",
+      "target": "3.327",
+      "label": "Supplier",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.294",
+      "source": "3.291",
+      "target": "3.56",
+      "label": "KRC",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "3.333",
+      "source": "3.284",
+      "target": "3.334",
+      "label": "",
+      "style": "dashed",
+      "slide": 3
+    },
+    {
+      "id": "3.21",
+      "source": "3.45",
+      "target": "3.19",
+      "label": "",
+      "style": "solid",
+      "slide": 3
+    },
+    {
+      "id": "4.273",
+      "source": "4.26",
+      "target": "4.5",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.20",
+      "source": "4.5",
+      "target": "4.19",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.30",
+      "source": "4.19",
+      "target": "4.29",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.54",
+      "source": "4.53",
+      "target": "4.58",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.63",
+      "source": "4.58",
+      "target": "4.462",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.318",
+      "source": "4.32",
+      "target": "4.448",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.447",
+      "source": "4.446",
+      "target": "4.456",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.450",
+      "source": "4.448",
+      "target": "4.468",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.452",
+      "source": "4.449",
+      "target": "4.451",
+      "label": "No",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.453",
+      "source": "4.449",
+      "target": "4.476",
+      "label": "Yes",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.454",
+      "source": "4.451",
+      "target": "4.449",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.457",
+      "source": "4.455",
+      "target": "4.456",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.458",
+      "source": "4.456",
+      "target": "4.479",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.463",
+      "source": "4.462",
+      "target": "4.469",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.464",
+      "source": "4.462",
+      "target": "4.446",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.470",
+      "source": "4.469",
+      "target": "4.448",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.474",
+      "source": "4.472",
+      "target": "4.473",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.475",
+      "source": "4.473",
+      "target": "4.449",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.477",
+      "source": "4.476",
+      "target": "4.468",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.478",
+      "source": "4.468",
+      "target": "4.455",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.482",
+      "source": "4.479",
+      "target": "4.459",
+      "label": "No",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.484",
+      "source": "4.479",
+      "target": "4.483",
+      "label": "Yes",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.485",
+      "source": "4.483",
+      "target": "4.459",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.43",
+      "source": "4.29",
+      "target": "4.32",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    },
+    {
+      "id": "4.471",
+      "source": "4.462",
+      "target": "4.472",
+      "label": "",
+      "style": "solid",
+      "slide": 4
+    }
+  ],
+  "cross_slide_edges": [
+    {
+      "source": "3.327",
+      "target": "4.26",
+      "label": "C"
+    },
+    {
+      "source": "3.19",
+      "target": "4.53",
+      "label": "B"
+    },
+    {
+      "source": "1.7",
+      "target": "2.26",
+      "label": "A"
+    }
+  ],
+  "meta": {
+    "source_file": "Testing.pptx",
+    "slides": 4,
+    "legend": {
+      "PSI": "Pre-Shipment Inspection",
+      "MRP": "Material Requirements Planning",
+      "PRs": "Purchase Requisitions",
+      "NTP": "Notice to Proceed",
+      "KRC": "Key Reference Code",
+      "WBS": "Work Breakdown Structure",
+      "BOM": "Bill of Materials",
+      "PO": "Purchase Order",
+      "PE": "Production Engineering"
+    },
+    "narrative": "1. The process starts in the Project lane, where a Purchase Order (PO) is created manually based on the Master Project Plan for FMI, while the Purchasing Department separately creates a manual PO for rejections.\n2. Purchasing routes the PO through Supervisor approval and emails it to the Shipping Supplier along with a shared Notice to Proceed (NTP).\n3. The Shipping Supplier emails confirmation of readiness for Pre-Shipment Inspection (PSI), and Purchasing acknowledges receipt.\n4. Purchasing sends the request to the Quality Department, which performs and confirms completion of the PSI.\n5. The Shipping Supplier issues a shipping notification; Purchasing receives it, attaches an Inbound Delivery Number to the shipment, and records the PO in SAP.\n6. Material Control executes the Receiving Process and the flow ends, with terminator \"A\" carrying the process to slide 2 for payment.\n7. On slide 2, the Shipping Supplier lane decides the Type of Payment: non-milestone invoices go directly to Accounting, while milestone invoices route through Purchasing and Project.\n8. For milestone invoices, Purchasing verifies against the Goods Receipt while Project receives the invoice with a Project Letter, checks it against the Milestone Achievement Checklist, and holds payment until the milestone is achieved.\n9. Once Project signs approval, Purchasing sends a Payment Control Sheet and Payment Request Form to Accounting, which processes payment (applying a Credit Memo where applicable) and the flow ends.\n10. In a parallel track on slide 3, Purchasing contacts suppliers for consignment parts and the Shipping Supplier accepts the requisition.\n11. Purchasing notifies Production Engineering (PE) to update the network; PE creates a Vendor Material Master for the additional parts and updates the Work Breakdown Structure (WBS) and Bill of Materials (BOM) assignment in SAP, ending that sub-branch.\n12. Purchasing creates a new PO manually in SAP, and the PSI cycle repeats: the Shipping Supplier confirms readiness, Purchasing acknowledges, Quality confirms PSI completion, and an Inbound Delivery Number is attached to the shipment.\n13. Purchasing submits a Freight Request, and the Shipping Supplier decides where to Ship To, routing the shipment either to the Receiving Supplier (terminator \"C\") or through Material Control's Receiving Process to end the flow.\n14. Terminators \"B\" (Shipping Supplier) and \"C\" (Receiving Supplier) both carry the process forward to slide 4.\n15. On slide 4, the Receiving Supplier receives the shipment, performs a Quality Check of incoming parts, and informs the Key Reference Code (KRC) contact, prompting Purchasing to receive confirmation.\n16. Via link \"B,\" the Shipping Supplier sends an invoice to Accounting, and the Type of Payment decision again splits milestone versus non-milestone handling.\n17. For milestone invoices, Purchasing verifies against the Confirmation, Project verifies the invoice, Project Letter, and Milestone Achievement Checklist, holds payment until the milestone is achieved, and signs approval.\n18. Purchasing sends the Payment Control Sheet and Payment Request Form to Accounting, which processes payment, applies credit for future invoices if a Credit Memo applies, and the process ends."
+  }
+}

@@ -1,0 +1,313 @@
+flowchart LR
+    subgraph "Slide 1"
+        subgraph "Shipping Supplier"
+            s1_n333["Supplier Send Email Ready for PSI"]
+            s1_n9["Get Acknowledgement"]
+            s1_n270["Shipping Notification"]
+            s1_n19["Inbound Delivery No. Attached to Shipment"]
+            s1_n7(["A"])
+        end
+        subgraph "System / Extract"
+            s1_n340[("SAP")]
+            s1_n341["Purchase Order"]
+        end
+        subgraph "Purchasing Department"
+            s1_n272["PO Created Manually Based on Master Project Plan for Rejections"]
+            s1_n274["PO Approval by  Supervisor"]
+            s1_n285["Send PO via Email to Supplier (shared NTP)"]
+            s1_n338["Purchasing Send to Quality Team to Perform PSI"]
+            s1_n347["Upon receipt of Packing List, Inbound, Delivery No. Created by Purchasing dept."]
+            s1_n43["Receive Shipping Notification from Supplier"]
+            s1_n3["MRP not considered No PRs"]
+            s1_n276["Freight Request"]
+            s1_n26(["Start"])
+        end
+        subgraph "Quality Department"
+            s1_n262["Quality Team Confirm Completion of PSI"]
+            s1_n44["PSI Request PSI Inspection PSI ticket"]
+        end
+        subgraph "Material Control"
+            s1_n283[["Receiving Process"]]
+            s1_n25(["End"])
+        end
+        subgraph "Project"
+            s1_n23["PO Created Manually Based on Master Project Plan for FMI"]
+            s1_n24["MRP not considered No PRs"]
+            s1_n29(["Start"])
+        end
+        s1_n2["Accounting"]
+        s1_n57["KRC"]
+    end
+
+    s1_n270 --> s1_n43
+    s1_n285 --> s1_n9
+    s1_n9 --> s1_n333
+    s1_n333 --> s1_n338
+    s1_n19 --> s1_n270
+    s1_n347 --> s1_n19
+    s1_n272 -.-> s1_n340
+    s1_n272 --> s1_n274
+    s1_n338 --> s1_n262
+    s1_n262 --> s1_n347
+    s1_n274 --> s1_n285
+    s1_n43 --> s1_n283
+    s1_n26 --> s1_n272
+    s1_n283 --> s1_n25
+    s1_n270 --> s1_n7
+    s1_n29 --> s1_n23
+    s1_n23 --> s1_n274
+
+    subgraph "Slide 2"
+        subgraph "Shipping Supplier"
+            s2_n26(["A"])
+            s2_n37["Send Invoice"]
+            s2_n11{"Type of Payment"}
+        end
+        subgraph "Accounting"
+            s2_n38["Receive Invoice via Mail / Email"]
+            s2_n307["Receive Payment Control Sheet and Payment Request Form"]
+            s2_n313["Process Payment"]
+            s2_n336(["End"])
+            s2_n445{"If with Credit Memo"}
+            s2_n454["Apply Credit for Future Invoices"]
+        end
+        subgraph "Purchasing Department"
+            s2_n279["Verify Milestone Invoice against Goods Receipt for Payment Eligibility"]
+            s2_n276["Create and Send Payment Control Sheet and Payment Request Form to Accounting"]
+            s2_n329["Receive Milestone Invoice via Email"]
+        end
+        subgraph "Project"
+            s2_n286{"Milestone Achieved?"}
+            s2_n289["Hold till and Release after Milestone Achievement"]
+            s2_n2["No"]
+            s2_n3["Yes"]
+            s2_n355["Receive Milestone Invoice and Project Letter"]
+            s2_n356["Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist"]
+            s2_n394["Sign for Approval of Payment"]
+        end
+        subgraph "Receiving Supplier"
+            s2_n60["Milestone (Advance Payment / Retention)"]
+            s2_n62["Milestone (Delivery)"]
+            s2_n63["Not Milestone"]
+        end
+        s2_n24["KRC"]
+    end
+
+    s2_n26 --> s2_n37
+    s2_n38 --> s2_n313
+    s2_n279 --> s2_n276
+    s2_n286 --> s2_n289
+    s2_n286 --> s2_n394
+    s2_n289 --> s2_n286
+    s2_n307 --> s2_n313
+    s2_n313 --> s2_n445
+    s2_n37 --> s2_n11
+    s2_n11 --> s2_n329
+    s2_n11 --> s2_n38
+    s2_n329 --> s2_n279
+    s2_n11 --> s2_n355
+    s2_n355 --> s2_n356
+    s2_n356 --> s2_n286
+    s2_n394 --> s2_n276
+    s2_n276 --> s2_n307
+    s2_n445 -->|"No"| s2_n336
+    s2_n445 -->|"Yes"| s2_n454
+    s2_n454 --> s2_n336
+
+    subgraph "Slide 3"
+        subgraph "Purchasing Department"
+            s3_n274["Contact Suppliers for Consignment Parts"]
+            s3_n26(["Start"])
+            s3_n17["Notify PE to Update Network"]
+            s3_n284["Create Purchase Order Manually"]
+            s3_n47["PO Approval with Supervisor  Manager"]
+            s3_n48["Send PO via Email to Supplier ​(shared NTP)​"]
+            s3_n51["Purchasing Send to Quality Team to Perform PSI"]
+            s3_n52["Upon receipt of Packing list, Inbound Delivery No. Created by Purchasing dept."]
+            s3_n56["Receive Shipping Notification from Supplier"]
+            s3_n257["Freight Request"]
+        end
+        subgraph "Shipping Supplier"
+            s3_n13["Accept Requisition"]
+            s3_n31["Supplier Send Email Ready for PSI"]
+            s3_n35["Get Acknowledgement"]
+            s3_n45["Inbound Delivery No. Attached to Shipment"]
+            s3_n291{"Ship To?"}
+            s3_n19(["B"])
+        end
+        subgraph "Production Engineering"
+            s3_n15["Create Vendor Material Master for Additional Parts"]
+            s3_n37["Update WBS and BOM Assignment"]
+            s3_n290(["End"])
+        end
+        subgraph "System / Extract"
+            s3_n298[("SAP")]
+            s3_n299["Material Master"]
+            s3_n303[("SAP")]
+            s3_n304["WBS"]
+            s3_n305[("SAP")]
+            s3_n306["BOM"]
+            s3_n334[("SAP")]
+            s3_n337["Purchase Order"]
+        end
+        subgraph "Quality Department"
+            s3_n59["Quality Team Confirm Completion of PSI"]
+        end
+        subgraph "Material Control"
+            s3_n62["PSI Request PSI Inspection PSI ticket"]
+            s3_n261["Receiving Process"]
+            s3_n270(["End"])
+        end
+        subgraph "Receiving Supplier"
+            s3_n327(["C"])
+        end
+        s3_n63["KRC"]
+    end
+
+    s3_n26 --> s3_n274
+    s3_n274 --> s3_n13
+    s3_n17 --> s3_n15
+    s3_n15 --> s3_n37
+    s3_n37 --> s3_n290
+    s3_n13 --> s3_n17
+    s3_n284 --> s3_n47
+    s3_n17 --> s3_n284
+    s3_n15 -.-> s3_n298
+    s3_n37 -.-> s3_n303
+    s3_n37 -.-> s3_n305
+    s3_n48 --> s3_n35
+    s3_n35 --> s3_n31
+    s3_n31 --> s3_n51
+    s3_n45 --> s3_n291
+    s3_n52 --> s3_n45
+    s3_n51 --> s3_n59
+    s3_n59 --> s3_n52
+    s3_n47 --> s3_n48
+    s3_n257 --> s3_n261
+    s3_n261 --> s3_n270
+    s3_n291 -->|"Supplier"| s3_n327
+    s3_n291 -->|"KRC"| s3_n56
+    s3_n284 -.-> s3_n334
+    s3_n45 --> s3_n19
+
+    subgraph "Slide 4"
+        subgraph "Receiving Supplier"
+            s4_n26(["C"])
+            s4_n5["Receive Shipment"]
+            s4_n19["Quality Check of Incoming Parts"]
+            s4_n29["Inform KRC"]
+            s4_n465["Milestone (Advance Payment / Retention)"]
+            s4_n466["Milestone (Delivery)"]
+            s4_n467["Not Milestone"]
+        end
+        subgraph "Purchasing Department"
+            s4_n32["Receive Confirmation"]
+            s4_n448["Verify Milestone Invoice against Confirmation for Payment Eligibility"]
+            s4_n468["Create and Send Payment Control Sheet and Payment Request Form to Accounting"]
+            s4_n469["Receive Milestone Invoice via Email"]
+        end
+        subgraph "Shipping Supplier"
+            s4_n53(["B"])
+            s4_n58["Send Invoice"]
+            s4_n462{"Type of Payment"}
+        end
+        subgraph "Accounting"
+            s4_n446["Receive Invoice via Mail / Email"]
+            s4_n455["Receive Payment Control Sheet and Payment Request Form"]
+            s4_n456["Process Payment"]
+            s4_n459(["End"])
+            s4_n479{"If with Credit Memo"}
+            s4_n483["Apply Credit for Future Invoices"]
+        end
+        subgraph "Project"
+            s4_n449{"Milestone Achieved?"}
+            s4_n451["Hold till and Release after Milestone Achievement"]
+            s4_n472["Receive Milestone Invoice and Project Letter"]
+            s4_n473["Verify Milestone Invoice / Project Letter / Milestone Achievement Checklist"]
+            s4_n476["Sign for Approval of Payment"]
+        end
+        s4_n15["KRC"]
+    end
+
+    s4_n26 --> s4_n5
+    s4_n5 --> s4_n19
+    s4_n19 --> s4_n29
+    s4_n53 --> s4_n58
+    s4_n58 --> s4_n462
+    s4_n32 --> s4_n448
+    s4_n446 --> s4_n456
+    s4_n448 --> s4_n468
+    s4_n449 -->|"No"| s4_n451
+    s4_n449 -->|"Yes"| s4_n476
+    s4_n451 --> s4_n449
+    s4_n455 --> s4_n456
+    s4_n456 --> s4_n479
+    s4_n462 --> s4_n469
+    s4_n462 --> s4_n446
+    s4_n469 --> s4_n448
+    s4_n472 --> s4_n473
+    s4_n473 --> s4_n449
+    s4_n476 --> s4_n468
+    s4_n468 --> s4_n455
+    s4_n479 -->|"No"| s4_n459
+    s4_n479 -->|"Yes"| s4_n483
+    s4_n483 --> s4_n459
+    s4_n29 --> s4_n32
+    s4_n462 --> s4_n472
+
+    %% cross-slide connections
+    s3_n327 -.->|"C"| s4_n26
+    s3_n19 -.->|"B"| s4_n53
+    s1_n7 -.->|"A"| s2_n26
+
+    class s1_n340 data_object
+    class s1_n341 annotation
+    class s2_n3 annotation
+    class s2_n276 annotation
+    class s1_n283 subprocess
+    class s4_n26 terminator
+    class s1_n7 terminator
+    class s2_n24 annotation
+    class s4_n29 terminator
+    class s1_n57 annotation
+    class s4_n26 terminator
+    class s2_n24 annotation
+    class s2_n286 decision
+    class s2_n336 terminator
+    class s2_n3 annotation
+    class s2_n60 annotation
+    class s3_n62 annotation
+    class s3_n63 annotation
+    class s2_n445 decision
+    class s4_n26 terminator
+    class s3_n290 terminator
+    class s3_n298 data_object
+    class s3_n299 annotation
+    class s3_n303 data_object
+    class s3_n304 annotation
+    class s3_n305 data_object
+    class s3_n306 annotation
+    class s3_n62 annotation
+    class s3_n270 terminator
+    class s3_n291 decision
+    class s3_n327 terminator
+    class s3_n334 data_object
+    class s3_n337 annotation
+    class s4_n19 terminator
+    class s3_n63 annotation
+    class s4_n26 terminator
+    class s4_n53 terminator
+    class s4_n15 annotation
+    class s4_n449 decision
+    class s4_n459 terminator
+    class s4_n462 decision
+    class s4_n465 annotation
+    class s4_n466 annotation
+    class s4_n467 annotation
+    class s4_n479 decision
+
+    classDef decision    fill:#fff3cd,stroke:#856404,color:#212529
+    classDef terminator  fill:#d1ecf1,stroke:#0c5460,color:#212529
+    classDef data_object fill:#d4edda,stroke:#155724,color:#212529
+    classDef subprocess  fill:#e2d9f3,stroke:#6f42c1,color:#212529
+    classDef annotation  fill:#f8f9fa,stroke:#adb5bd,color:#6c757d,font-style:italic

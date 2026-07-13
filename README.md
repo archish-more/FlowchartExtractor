@@ -62,3 +62,28 @@ $env:RUN_LIVE="1"; python -m pytest
   `near_threshold` distance gate is reserved (not yet applied) because a naive
   center-distance gate mishandles large nodes — confirmed-arrow endpoints sit at
   node borders, not centers.
+
+
+## how to run 
+
+# Live LLM (per-slide passes, ~9 min for 4 slides, $0 via CLI)
+flowchart-extract Testing.pptx --out results/testing_live/ --enrich
+
+# Offline (~30 ms, deterministic)
+flowchart-extract Testing.pptx --out results/testing_offline/ --enrichment-file enrichment.json
+
+
+The answer, plainly
+
+The enrichment JSON is produced by the LLM during a live --enrich run. Now that --save-enrichment exists, the full lifecycle is:
+
+Generate it once (LLM does the semantic reasoning)
+
+flowchart-extract Testing.pptx --out results/live/ --enrich --save-enrichment enrichment.json
+Takes ~9 min on a 4-slide deck. Runs 4 per-slide LLM calls + 1 narrative call through your claude CLI (no API key). Produces:
+- results/live/Testing_deck.json — full enriched deck
+- results/live/Testing_slide{1..4}.json — per-slide enriched
+- enrichment.json — reusable semantic layer
+
+mermaid generation
+flowchart-extract Testing.pptx --out results/live/ --enrich --save-enrichment enrichment.json --mermaid

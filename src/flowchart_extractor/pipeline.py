@@ -21,7 +21,7 @@ def process_image(
     path: str | Path,
     out_dir: str | Path,
     client,
-    model: str = "claude-opus-4-8",
+    model: str = "claude-sonnet-5",
     overlay: bool = True,
     extract_fn=extract,
     reconcile_fn=reconcile,

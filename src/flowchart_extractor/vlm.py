@@ -1,5 +1,6 @@
 import json
 import re
+import subprocess
 import time
 
 from .schema import Canvas, Edge, Endpoints, Node, Result
@@ -167,10 +168,108 @@ def _make_request(client, model: str, image_b64: str, extra: str) -> dict:
     return parse_response(_message_text(response))
 
 
+def _make_request_cli(image_b64: str, extra: str, model: str = "") -> dict:
+    prompt = build_prompt()
+    if extra:
+        prompt = prompt + "\n\n" + extra
+    message = json.dumps({
+        "type": "user",
+        "message": {
+            "role": "user",
+            "content": [
+                {
+                    "type": "image",
+                    "source": {
+                        "type": "base64",
+                        "media_type": "image/png",
+                        "data": image_b64,
+                    },
+                },
+                {"type": "text", "text": prompt},
+            ],
+        },
+    }) + "\n"
+    cmd = [
+        "powershell", "-NoProfile", "-Command",
+        "claude", "-p", "--verbose",
+        "--input-format", "stream-json",
+        "--output-format", "stream-json",
+    ]
+    if model:
+        cmd.extend(["--model", model])
+    proc = subprocess.run(
+        cmd,
+        input=message,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        timeout=300,
+    )
+    if proc.returncode != 0:
+        raise RuntimeError(
+            f"claude CLI failed (exit {proc.returncode}): {proc.stderr.strip()}"
+        )
+    # stream-json output is NDJSON; collect all text deltas into one string
+    text_parts: list[str] = []
+    for line in proc.stdout.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        # final result event carries the full assistant text
+        if event.get("type") == "result":
+            result_text = event.get("result", "")
+            if result_text:
+                return parse_response(result_text)
+        # assistant streaming deltas
+        elif event.get("type") == "assistant":
+            for block in event.get("message", {}).get("content", []):
+                if block.get("type") == "text":
+                    text_parts.append(block["text"])
+    return parse_response("".join(text_parts))
+
+
+def extract_cli(
+    image_b64: str,
+    client=None,
+    model: str = "",
+    max_retries: int = 3,
+    sleep=time.sleep,
+) -> dict:
+    """Extract using the local ``claude`` CLI — no ANTHROPIC_API_KEY needed."""
+    last_exc: Exception | None = None
+    reprompted = False
+    extra = ""
+    attempt = 0
+    while attempt < max_retries:
+        attempt += 1
+        try:
+            return _make_request_cli(image_b64, extra, model=model)
+        except VLMParseError as exc:
+            last_exc = exc
+            if reprompted:
+                raise
+            reprompted = True
+            extra = (
+                "Your previous reply was not valid JSON "
+                f"({exc}). Reply with ONLY the JSON object."
+            )
+        except Exception as exc:
+            last_exc = exc
+            if attempt >= max_retries:
+                raise
+            sleep(2 ** (attempt - 1))
+    assert last_exc is not None
+    raise last_exc
+
+
 def extract(
     image_b64: str,
     client,
-    model: str = "claude-sonnet-4-6",
+    model: str = "claude-sonnet-5",
     max_retries: int = 3,
     sleep=time.sleep,
 ) -> dict:
